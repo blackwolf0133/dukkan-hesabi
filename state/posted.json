@@ -171,6 +171,15 @@
       "media_id": "18652026532013139",
       "permalink": "https://www.instagram.com/reel/DgS44oIBsJh/",
       "story_id": "17997356316048291"
+    },
+    {
+      "id": "802A",
+      "title": "Zehri Emdin",
+      "date": "2026-11-29",
+      "slot": "11:50",
+      "media_id": "18022448831952889",
+      "permalink": "https://www.instagram.com/reel/DgUco0pBjQc/",
+      "story_id": "17920761924467470"
     }
   ],
   "atlanan": [
@@ -180,6 +189,7 @@
     "402B",
     "502B",
     "602B",
-    "702B"
+    "702B",
+    "802B"
   ]
 }
