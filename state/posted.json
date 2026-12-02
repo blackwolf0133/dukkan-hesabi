@@ -225,6 +225,15 @@
       "media_id": "18111629942251098",
       "permalink": "https://www.instagram.com/reel/DganP14AIp9/",
       "story_id": "18079193549475659"
+    },
+    {
+      "id": "1102A",
+      "title": "Koştun",
+      "date": "2026-12-02",
+      "slot": "11:50",
+      "media_id": "17924720025528873",
+      "permalink": "https://www.instagram.com/reel/DgcK2VPB7vj/",
+      "story_id": "18131339947881548"
     }
   ],
   "atlanan": [
@@ -237,6 +246,7 @@
     "702B",
     "802B",
     "902B",
-    "1002B"
+    "1002B",
+    "1102B"
   ]
 }
