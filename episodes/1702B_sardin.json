@@ -1,0 +1,69 @@
+{
+  "id": "1702B",
+  "slug": "sardin",
+  "title": "Sardın",
+  "dizi_adi": "Soğukta Titreme",
+  "gece": 2,
+  "dal": "B",
+  "seed": 90191,
+  "scenes": [
+    {
+      "text": "Islak giysileri çıkarıp sarmayı seçtin. Doğru seçim.",
+      "prompt": "A dry blanket being wrapped around a seated figure seen from behind, snowy dusk, warm tones"
+    },
+    {
+      "text": "Kuru battaniyelere sardın, başını da örttün.",
+      "prompt": "Layers of blankets around a seated figure with a covered head, snowy dusk, soft light"
+    },
+    {
+      "text": "Yerden gelen soğuğu kesmek için altına bir mat serdin.",
+      "prompt": "A foam mat spread on snow under a seated figure seen from behind"
+    },
+    {
+      "text": "Uyanıksa ılık, tatlı, alkolsüz bir şey içirdin.",
+      "prompt": "A warm steaming cup held in a hand beside a campfire glow, faceless"
+    },
+    {
+      "text": "Mayo Clinic, MedlinePlus ve CDC aynı şeyi söylüyor: nazik ol, ısıyı gövdeden başla.",
+      "prompt": "A steady warm campfire glow in the snow, calm mood"
+    },
+    {
+      "text": "Kolları ovma, içki verme. Acil yardımı çağır.",
+      "prompt": "Snowy campsite with a phone glowing in a hand, soft light"
+    },
+    {
+      "text": "Soğuk tehlikelidir. Islak giysi vücudun ısısını hızla çalıyor.",
+      "prompt": "Wet gloves and jacket hanging on a rope in snow, blue light, no person"
+    },
+    {
+      "text": "Kafa karışıklığı ve tökezleme hipotermi belirtisidir.",
+      "prompt": "A pair of boots stumbling lines in the snow seen from above, blue dusk"
+    },
+    {
+      "text": "Yumuşak davran. Sert hareket kalbi zorlayabilir.",
+      "prompt": "A gentle hand placing a blanket on a seated figure seen from behind, soft light"
+    },
+    {
+      "text": "Bunu kışın kampa giden birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "Snowy forest at sunrise, a tent glowing warm, hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Islak giysiyi çıkar, sar; ovma, içki verme",
+    "kaynak": "Mayo Clinic, MedlinePlus ve CDC"
+  },
+  "caption": "Çoğunluk ıslakları çıkarıp sarmayı seçti ve haklıydı. Peki ovmak neden yanlış? ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/diseases-conditions/hypothermia/diagnosis-treatment/drc-20352688",
+    "https://medlineplus.gov/ency/article/000038.htm",
+    "https://cdc.gov/winter-weather/prevention/index.html"
+  ]
+}

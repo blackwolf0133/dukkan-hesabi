@@ -1,0 +1,62 @@
+{
+  "id": "1801",
+  "slug": "ormanda_kayboldun",
+  "title": "Ormanda Kayboldun",
+  "dizi_adi": "Ormanda Kayboldun",
+  "gece": 1,
+  "seed": 90181,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Ormanda yolunu tamamen kaybettin. Altmış saniyen var.",
+      "prompt": "First-person view in a dense forest at dusk with fading light between tall trees, faceless"
+    },
+    {
+      "text": "Patikayı yarım saat önce kaçırdın. Hava kararmaya başlıyor.",
+      "prompt": "A faint trail disappearing among trees at dusk, cool light"
+    },
+    {
+      "text": "Telefon çekmiyor. Bir yönü seçip yürümek çok cazip.",
+      "prompt": "A phone held up in a hand with a dim screen in a forest at dusk, no face"
+    },
+    {
+      "text": "Şarjın az, suyun az ve gün ışığı sönüyor.",
+      "prompt": "A half-empty water bottle and a dim flashlight on a mossy log at dusk"
+    },
+    {
+      "text": "Rüzgâr sertleşiyor ve sıcaklık hızla düşüyor.",
+      "prompt": "Wind moving through pine trees at dusk, cool blue light"
+    },
+    {
+      "text": "Bir tepe görüyorsun. Belki yol oradadır.",
+      "prompt": "A distant forested hill in fading light seen from within the forest"
+    },
+    {
+      "text": "Ayakların yorulmuş ve susadın.",
+      "prompt": "Close view of dusty hiking boots standing on forest floor, dusk"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Yürümeye devam mı ederdin, yoksa olduğun yerde mi kalırdın?",
+      "prompt": "Wide shot of a figure seen from behind standing in a dim forest clearing, dusk light"
+    }
+  ],
+  "secim": {
+    "A": "Yürümeye devam et",
+    "B": "Olduğun yerde kal"
+  },
+  "caption": "Yürümeye devam etmek mi, olduğun yerde kalmak mı? Panik seni daha uzağa götürebilir. 🌲⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://home.nps.gov/articles/gtgemergencyplan.htm",
+    "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+    "https://emd.wv.gov/About/News/Pages/10-Essential-Tips-for-Wilderness-Survival.aspx",
+    "https://www.army.mil/article-amp/189902/take_a_hike"
+  ]
+}

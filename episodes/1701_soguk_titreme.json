@@ -1,0 +1,61 @@
+{
+  "id": "1701",
+  "slug": "soguk_titreme",
+  "title": "Soğukta Titreme",
+  "dizi_adi": "Soğukta Titreme",
+  "gece": 1,
+  "seed": 90171,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Arkadaşın soğuktan titriyor. Altmış saniyen var.",
+      "prompt": "Snowy campsite at dusk, a seated figure wrapped partly in a wet jacket seen from behind, cold blue light"
+    },
+    {
+      "text": "Karlı bir kampta ıslandınız. Rüzgâr sertleşti.",
+      "prompt": "Wind blowing snow across a tent camp, wet jackets hanging, cold blue light"
+    },
+    {
+      "text": "Arkadaşın uyuşuyor, tökezliyor ve cümleleri karışıyor.",
+      "prompt": "A seated figure slumped slightly, seen from behind, snowy dusk, shallow focus"
+    },
+    {
+      "text": "Yanında kuru bir battaniye, bir de şişe ısıtılmış içki var.",
+      "prompt": "A dry blanket and a small flask on a log in the snow, blue evening light"
+    },
+    {
+      "text": "Hava eksi on. Sıcak çadır on dakika ötede.",
+      "prompt": "A glowing orange tent far across a snowy slope at dusk"
+    },
+    {
+      "text": "Ellerin de uyuşuyor ve kamp ocağın sönmüş.",
+      "prompt": "Cold hands near an extinguished camp stove in snow, blue light, faceless"
+    },
+    {
+      "text": "Telefon çekiyor ama yardım gelmesi uzun sürebilir.",
+      "prompt": "A phone glowing with weak signal in a gloved hand, snowy dusk, no face"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Kollarını ovup içki mi verirdin, yoksa ıslak giysileri çıkarıp sarar mıydın?",
+      "prompt": "Wide shot of a snowy campsite with a seated figure and a blanket, cold blue light, faceless"
+    }
+  ],
+  "secim": {
+    "A": "Kollarını ov, içki ver",
+    "B": "Islakları çıkar, battaniyeye sar"
+  },
+  "caption": "Kollarını ovmak mı, ıslak giysileri çıkarıp sarmak mı? Soğukta iyi niyet yetmez. ❄️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/diseases-conditions/hypothermia/diagnosis-treatment/drc-20352688",
+    "https://medlineplus.gov/ency/article/000038.htm",
+    "https://cdc.gov/winter-weather/prevention/index.html"
+  ]
+}

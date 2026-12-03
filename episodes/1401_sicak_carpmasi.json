@@ -1,0 +1,58 @@
+{
+  "id": "1401",
+  "slug": "sicak_carpmasi",
+  "title": "Sıcak Çarpması",
+  "dizi_adi": "Sıcak Çarpması",
+  "gece": 1,
+  "seed": 90141,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Arkadaşın sıcakta yere yığıldı. Altmış saniyen var.",
+      "prompt": "First-person view looking down at a person lying on dry ground in harsh midday sun, faceless, seen from behind, heat haze"
+    },
+    {
+      "text": "Öğle güneşi altında saatlerdir yürüyorsunuz. Gölge yok, rüzgâr yok.",
+      "prompt": "Two hikers seen from behind on a sun-baked dusty trail under a blazing sun, shimmering heat"
+    },
+    {
+      "text": "Yüzü kıpkırmızı. Ayakta duramıyor, ne dediğini de anlamıyorsun.",
+      "prompt": "Close view of a hand resting on the shoulder of a person, bright harsh sunlight, no face visible"
+    },
+    {
+      "text": "Vücudu yanıyor gibi sıcak. Her dakika daha da kötüleşiyor.",
+      "prompt": "A person lying in the sun seen from far, shimmering heat haze, warm orange light"
+    },
+    {
+      "text": "Biraz ötede bir ağaç gölgesi var, çantanda da bir şişe su.",
+      "prompt": "A lone tree casting shade beside a trail and a water bottle in a backpack, dry landscape"
+    },
+    {
+      "text": "Telefonun çekiyor, ama sana bir dakikadan fazla vakit yok.",
+      "prompt": "A phone in a hand with full signal bars glowing in harsh sunlight, faceless"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Hemen soğutup yardım mı çağırırdın, yoksa gölgede su mu içirirdin?",
+      "prompt": "Wide shot of a dusty trail with a person lying near a lone tree, shimmering heat, seen from far"
+    }
+  ],
+  "secim": {
+    "A": "Hemen soğut, yardım çağır",
+    "B": "Gölgede yatır, su içir"
+  },
+  "caption": "Hemen soğutup yardım çağırmak mı, gölgede su içirmek mi? Bazen ilk hamle her şeyi belirler. 🔥⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke",
+    "https://www.mayoclinic.org/first-aid/first-aid-heatstroke/basics/art-20056655",
+    "https://www.cdc.gov/nceh/hsb/extreme/Heat_Illness/page492.html",
+    "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tw3250spec"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "1602A",
+  "slug": "elektrigi_kestin",
+  "title": "Elektriği Kestin",
+  "dizi_adi": "Elektrik Çarpması",
+  "gece": 2,
+  "dal": "A",
+  "seed": 90171,
+  "scenes": [
+    {
+      "text": "Elektriği kesmeyi seçtin. Doğru seçim.",
+      "prompt": "A hand switching off a wall fuse panel lever, warm light, faceless"
+    },
+    {
+      "text": "Sigortayı indirdin, sonra arkadaşına dokundun.",
+      "prompt": "A hand flipping a breaker switch down, close view, soft light"
+    },
+    {
+      "text": "Işık söndü ama arkadaşın kurtuldu. Hemen acil yardımı aradın.",
+      "prompt": "A dim bathroom lit by phone light, a phone held in a hand, calm mood"
+    },
+    {
+      "text": "Mayo Clinic, St John Ambulance ve Better Health aynı şeyi söylüyor: akım kesilmeden dokunma.",
+      "prompt": "A neat wall fuse panel closed and calm, soft light"
+    },
+    {
+      "text": "Kesemiyorsan kuru tahta bir cisimle ayır. Islak zeminde asla yaklaşma.",
+      "prompt": "A dry wooden broom handle leaning on a tiled wall, soft light"
+    },
+    {
+      "text": "Sonra arkadaşının nefesini kontrol et ve acil yardım gelene kadar yanında kal.",
+      "prompt": "A calm hallway with a blanket on a chair, soft light, no people visible"
+    },
+    {
+      "text": "Önce sigortayı indir ya da fişi çek, sonra arkadaşına yaklaş.",
+      "prompt": "A hand flipping a breaker switch, close view, soft light"
+    },
+    {
+      "text": "Su elektriği iletir. Islak zeminde kimseye dokunma.",
+      "prompt": "A glossy wet tiled floor reflecting light, no people, cold light"
+    },
+    {
+      "text": "Yüksek gerilim hatlarına en az altı metre uzak dur.",
+      "prompt": "A tall power line against evening sky, calm light, no people"
+    },
+    {
+      "text": "Bunu evde çocuğu olan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "A warm living room with a night lamp glowing, calm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Elektriği kesmeden ona dokunma",
+    "kaynak": "Mayo Clinic, St John Ambulance ve Better Health"
+  },
+  "caption": "Çoğunluk önce elektriği kesti ve haklıydı. Peki kolundan çekmek neden tehlikeli? ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695",
+    "https://www.sja.org.uk/first-aid-advice/electrocution/",
+    "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+}

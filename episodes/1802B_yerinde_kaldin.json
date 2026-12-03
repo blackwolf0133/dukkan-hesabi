@@ -1,0 +1,70 @@
+{
+  "id": "1802B",
+  "slug": "yerinde_kaldin",
+  "title": "Yerinde Kaldın",
+  "dizi_adi": "Ormanda Kayboldun",
+  "gece": 2,
+  "dal": "B",
+  "seed": 90201,
+  "scenes": [
+    {
+      "text": "Olduğun yerde kalmayı seçtin. Doğru seçim.",
+      "prompt": "A figure seen from behind sitting at the base of a big tree in a forest at dusk, calm light"
+    },
+    {
+      "text": "Yerini koruyup düdükle işaret verdin. Bağırmak yerine enerjini sakladın.",
+      "prompt": "A whistle hanging from a backpack strap in a forest, soft light, faceless"
+    },
+    {
+      "text": "Parlak bir şey giyip açık bir yere çıktın, battaniyeyle ısındın.",
+      "prompt": "A bright jacket on a figure at a small clearing seen from behind, evening light"
+    },
+    {
+      "text": "Arama ekibi önce son bilinen konumuna bakar. Seni orada buldu.",
+      "prompt": "Flashlight beams moving between trees in a dark forest, far away, search team silhouettes"
+    },
+    {
+      "text": "NPS, Orman Servisi ve WVEMD aynı şeyi söylüyor: dur, sakin kal, yerinde kal.",
+      "prompt": "A quiet forest at dusk with a tree trunk in soft focus, calm mood"
+    },
+    {
+      "text": "Telefon çekiyorsa konumunu paylaş. Yürüyüşten önce bir yakınına rotanı söyle.",
+      "prompt": "A phone showing a location marker in a hand, faceless, soft light"
+    },
+    {
+      "text": "Panik seni arama bölgesinden uzaklaştırabilir.",
+      "prompt": "A foggy forest with winding paths, dusk light, no people"
+    },
+    {
+      "text": "Düdük çal, parlak bir şey salla ve enerjini koru.",
+      "prompt": "A bright jacket on a branch swaying in a forest clearing at dusk"
+    },
+    {
+      "text": "Mümkünse yağmurdan ve rüzgârdan korunan bir yer bul.",
+      "prompt": "A shelter under a leaning tree trunk in a forest, soft light, no person"
+    },
+    {
+      "text": "Bunu doğaya çıkan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "Forest trail at sunrise with golden light through trees, hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Dur, olduğun yerde kal, sesle işaret ver",
+    "kaynak": "NPS, Orman Servisi ve WVEMD"
+  },
+  "caption": "Çoğunluk yerinde kalmayı seçti ve haklıydı. Peki yürümek neden riskli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://home.nps.gov/articles/gtgemergencyplan.htm",
+    "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+    "https://emd.wv.gov/About/News/Pages/10-Essential-Tips-for-Wilderness-Survival.aspx",
+    "https://www.army.mil/article-amp/189902/take_a_hike"
+  ]
+}

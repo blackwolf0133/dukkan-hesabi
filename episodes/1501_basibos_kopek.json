@@ -1,0 +1,61 @@
+{
+  "id": "1501",
+  "slug": "basibos_kopek",
+  "title": "Başıboş Köpek",
+  "dizi_adi": "Başıboş Köpek",
+  "gece": 1,
+  "seed": 90151,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Başıboş bir köpek sana doğru koşuyor. Altmış saniyen var.",
+      "prompt": "First-person view down a quiet suburban street with a large dog running toward the camera in the distance, faceless"
+    },
+    {
+      "text": "Sokakta yalnızsın. Yakında kimse, açık bir kapı da yok.",
+      "prompt": "An empty quiet street with closed gates and parked cars, evening light, seen from the pedestrian view"
+    },
+    {
+      "text": "Köpek hırlıyor ve dişlerini gösteriyor. Mesafe hızla kapanıyor.",
+      "prompt": "A large dog with lowered head and bared teeth walking forward, shallow focus, dusk"
+    },
+    {
+      "text": "İçinden bir ses koşmanı söylüyor. Evin kapısı elli metre ötede.",
+      "prompt": "First-person view of a house door far down the street, slightly blurred edges, tension"
+    },
+    {
+      "text": "Kalbin gümbür gümbür atıyor. Her saniye karar vermeni zorlaştırıyor.",
+      "prompt": "Blurred street at dusk with a distant dog, tense shallow focus, faceless"
+    },
+    {
+      "text": "Elinde yalnızca bir çanta var. Köpek sana doğru hızlandı.",
+      "prompt": "A backpack hanging from a hand at the side of the frame, dog approaching in the distance, dusk"
+    },
+    {
+      "text": "Köpek şimdi on beş metre ötede. Karar vakti geldi.",
+      "prompt": "Close view of a dog's front paws on asphalt approaching, shallow focus, dusk"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Koşup kaçar mıydın, yoksa durup hareketsiz mi kalırdın?",
+      "prompt": "Wide shot of a person seen from behind standing on a street with a dog in the distance, dusk light"
+    }
+  ],
+  "secim": {
+    "A": "Koşarak kaç",
+    "B": "Dur, hareketsiz kal"
+  },
+  "caption": "Koşup kaçmak mı, durup hareketsiz kalmak mı? Kalbin ne derse desin, doğru cevap tersi olabilir. 🐕⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.somervillema.gov/departments/animal-control/avoid-being-attacked-by-a-dog",
+    "https://www.charlottenc.gov/cmpd/Animal-Care-and-Control/Resources/Pet-Safety-and-Wellness/Bite-Prevention-and-Safety",
+    "https://clark.wa.gov/community-development/dog-bite-prevention"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "1802A",
+  "slug": "yurudun",
+  "title": "Yürüdün",
+  "dizi_adi": "Ormanda Kayboldun",
+  "gece": 2,
+  "dal": "A",
+  "seed": 90191,
+  "scenes": [
+    {
+      "text": "Yürümeye devam etmeyi seçtin.",
+      "prompt": "First-person view walking through a dim forest, blurred branches, dusk"
+    },
+    {
+      "text": "Bir süre sonra aynı çalılığa tekrar geldin.",
+      "prompt": "The same mossy rock seen twice in a forest, dusk, calm light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Dar bir patika buldun.",
+      "prompt": "A narrow dirt trail appearing between trees in dusk light"
+    },
+    {
+      "text": "Gerçekte kaybolunca yürümek seni arama bölgesinden uzaklaştırabilir.",
+      "prompt": "A wide foggy forest with many paths, dusk light, no people"
+    },
+    {
+      "text": "NPS, Orman Servisi ve WVEMD aynı şeyi söylüyor: dur, sakin kal, yerinde kal.",
+      "prompt": "A quiet forest at dusk with a tree trunk in soft focus, calm mood"
+    },
+    {
+      "text": "Bir ağacın dibinde bekle, düdükle işaret ver ve parlak bir şey giy.",
+      "prompt": "A figure seen from behind sitting at the base of a tree with a whistle on the backpack, soft light"
+    },
+    {
+      "text": "Panik seni arama bölgesinden uzaklaştırabilir.",
+      "prompt": "A foggy forest with winding paths, dusk light, no people"
+    },
+    {
+      "text": "Düdük çal, parlak bir şey salla ve enerjini koru.",
+      "prompt": "A bright jacket on a branch swaying in a forest clearing at dusk"
+    },
+    {
+      "text": "Mümkünse yağmurdan ve rüzgârdan korunan bir yer bul.",
+      "prompt": "A shelter under a leaning tree trunk in a forest, soft light, no person"
+    },
+    {
+      "text": "Bunu doğaya çıkan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "Forest trail at sunrise with golden light through trees, hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Dur, olduğun yerde kal, sesle işaret ver",
+    "kaynak": "NPS, Orman Servisi ve WVEMD"
+  },
+  "caption": "Çoğunluk yürümeyi seçti. Ama kaybolunca doğru hamle ne? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://home.nps.gov/articles/gtgemergencyplan.htm",
+    "https://www.fs.usda.gov/visit/know-before-you-go/if-you-get-lost",
+    "https://emd.wv.gov/About/News/Pages/10-Essential-Tips-for-Wilderness-Survival.aspx",
+    "https://www.army.mil/article-amp/189902/take_a_hike"
+  ]
+}

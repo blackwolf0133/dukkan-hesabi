@@ -1,0 +1,69 @@
+{
+  "id": "1502A",
+  "slug": "kostun",
+  "title": "Koştun",
+  "dizi_adi": "Başıboş Köpek",
+  "gece": 2,
+  "dal": "A",
+  "seed": 90161,
+  "scenes": [
+    {
+      "text": "Koşarak kaçmayı seçtin.",
+      "prompt": "First-person view of running down a street, blurred motion, evening light"
+    },
+    {
+      "text": "Köpek peşinden koştu ama bir köşede durdu.",
+      "prompt": "A dog stopping at a street corner behind a parked car, dusk"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Bir kapıdan içeri girebildin.",
+      "prompt": "A house door closing seen from inside, warm light through a window"
+    },
+    {
+      "text": "Gerçekte koşmak köpeği kovalamaya iter. Dört ayaklıyı geçemezsin.",
+      "prompt": "A running shadow on pavement stretching long in evening light, no person visible"
+    },
+    {
+      "text": "ABD'li yerel hayvan kontrol birimleri aynı şeyi söylüyor: asla koşma.",
+      "prompt": "A quiet street at golden hour with a lone lamppost, calm mood"
+    },
+    {
+      "text": "Dur, kollarını yanına indir, gözlerine bakma ve sessiz kal.",
+      "prompt": "A person seen from behind standing still with arms at sides on a street, dusk"
+    },
+    {
+      "text": "Dur, kollarını yanına indir, gözlerine bakma, sakin kal.",
+      "prompt": "A person seen from behind standing still with relaxed arms at a quiet street, dusk"
+    },
+    {
+      "text": "Köpek ilgisini kaybedince geri çekil, ama arkanı dönüp koşma.",
+      "prompt": "A figure stepping backward slowly on a quiet street, a dog far away, dusk"
+    },
+    {
+      "text": "Çok kısa süre içinde yakınında güvenli bir yer bulursan oraya yürü.",
+      "prompt": "A quiet shop entrance glowing with warm light at the end of a street, dusk"
+    },
+    {
+      "text": "Bunu köpeklerden korkan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "A park path at sunset with a leash lying on a bench, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Koşma; dur, hareketsiz kal, gözlerine bakma",
+    "kaynak": "ABD yerel hayvan kontrol birimleri"
+  },
+  "caption": "Çoğunluk koşmayı seçti. Ama köpek karşısında doğru hamle ne? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.somervillema.gov/departments/animal-control/avoid-being-attacked-by-a-dog",
+    "https://www.charlottenc.gov/cmpd/Animal-Care-and-Control/Resources/Pet-Safety-and-Wellness/Bite-Prevention-and-Safety",
+    "https://clark.wa.gov/community-development/dog-bite-prevention"
+  ]
+}

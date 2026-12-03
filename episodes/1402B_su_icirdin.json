@@ -1,0 +1,70 @@
+{
+  "id": "1402B",
+  "slug": "su_icirdin",
+  "title": "Su İçirdin",
+  "dizi_adi": "Sıcak Çarpması",
+  "gece": 2,
+  "dal": "B",
+  "seed": 90161,
+  "scenes": [
+    {
+      "text": "Gölgede su içirmeyi seçtin.",
+      "prompt": "A hiker seen from behind helping a seated friend in the shade of a tree, bright day"
+    },
+    {
+      "text": "Arkadaşın birkaç yudum alıp öksürdü ama toparlandı.",
+      "prompt": "A water bottle held near a seated figure in shade, faceless, soft light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Yardım çabuk geldi.",
+      "prompt": "A distant glow of ambulance lights on a sunny road beyond a dry field"
+    },
+    {
+      "text": "Gerçekte bilinci karışık birine su içirmek güvenli değil.",
+      "prompt": "Close view of a water bottle cap on dry ground, harsh sunlight"
+    },
+    {
+      "text": "Kızılhaç, Mayo Clinic ve CDC aynı şeyi söylüyor: sıcak çarpmasında ilk öncelik hızlı soğutmak.",
+      "prompt": "A calm shaded trail with a wet towel and an open backpack in soft light"
+    },
+    {
+      "text": "Acil yardımı ara, fazla kıyafeti çıkar, ıslak bezlerle soğut, yelpazele.",
+      "prompt": "Wet towels draped over a sitting figure in the shade, seen from behind, soft light"
+    },
+    {
+      "text": "Isı sürekli yükselirse beyin ve organlar zarar görebilir.",
+      "prompt": "A heat haze over a dry trail with a shaded tree, calm mood, no person"
+    },
+    {
+      "text": "Soğutmaya her dakika gecikmek tehlike demek.",
+      "prompt": "A watch face glowing in a sunlit hand with a wet cloth, no face"
+    },
+    {
+      "text": "Fazla giysi ve ayakkabıları da çıkarmak ısıyı hızlı atmanı sağlar.",
+      "prompt": "A pair of hiking boots and a jacket set aside on a shaded rock, soft light"
+    },
+    {
+      "text": "Bunu yazın yürüyüşe giden birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "Sunset over a quiet trail with two backpacks leaning on a tree, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Önce yardım çağır, hemen soğutmaya başla",
+    "kaynak": "Kızılhaç, Mayo Clinic ve CDC"
+  },
+  "caption": "Çoğunluk su içirmeyi seçti. Ama sıcak çarpmasında asıl öncelik ne? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/heat-stroke",
+    "https://www.mayoclinic.org/first-aid/first-aid-heatstroke/basics/art-20056655",
+    "https://www.cdc.gov/nceh/hsb/extreme/Heat_Illness/page492.html",
+    "https://myhealth.alberta.ca/health/Pages/conditions.aspx?hwid=tw3250spec"
+  ]
+}

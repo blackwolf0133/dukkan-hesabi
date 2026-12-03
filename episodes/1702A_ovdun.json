@@ -1,0 +1,69 @@
+{
+  "id": "1702A",
+  "slug": "ovdun",
+  "title": "Ovdun",
+  "dizi_adi": "Soğukta Titreme",
+  "gece": 2,
+  "dal": "A",
+  "seed": 90181,
+  "scenes": [
+    {
+      "text": "Kollarını ovup içki vermeyi seçtin.",
+      "prompt": "A hand rubbing a sleeved arm in cold blue light, seen from behind, snowy dusk"
+    },
+    {
+      "text": "Arkadaşın biraz ısındı gibi oldu ama uykulu kaldı.",
+      "prompt": "A seated figure wrapped in a blanket seen from behind, snowy dusk, soft light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Yardım yola çıktı.",
+      "prompt": "A distant light on a snowy trail approaching the camp, dusk"
+    },
+    {
+      "text": "Gerçekte ovmak kalbi zorlayabilir, içki ise ısınmayı geciktirir.",
+      "prompt": "A closed flask on a snowy log, cold light"
+    },
+    {
+      "text": "Mayo Clinic, MedlinePlus ve CDC aynı şeyi söylüyor: nazik ol, ıslak giysileri çıkar.",
+      "prompt": "A dry blanket laid out on a snowy log, soft light"
+    },
+    {
+      "text": "Kuru battaniyeye sar, gövdeden ısıt, alkolsüz sıcak bir şey içir.",
+      "prompt": "A warm steaming cup held in a hand beside a campfire glow, faceless"
+    },
+    {
+      "text": "Soğuk tehlikelidir. Islak giysi vücudun ısısını hızla çalıyor.",
+      "prompt": "Wet gloves and jacket hanging on a rope in snow, blue light, no person"
+    },
+    {
+      "text": "Kafa karışıklığı ve tökezleme hipotermi belirtisidir.",
+      "prompt": "A pair of boots stumbling lines in the snow seen from above, blue dusk"
+    },
+    {
+      "text": "Yumuşak davran. Sert hareket kalbi zorlayabilir.",
+      "prompt": "A gentle hand placing a blanket on a seated figure seen from behind, soft light"
+    },
+    {
+      "text": "Bunu kışın kampa giden birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "Snowy forest at sunrise, a tent glowing warm, hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Islak giysiyi çıkar, sar; ovma, içki verme",
+    "kaynak": "Mayo Clinic, MedlinePlus ve CDC"
+  },
+  "caption": "Çoğunluk ovup içki vermeyi seçti. Ama hipotermide doğru hamle ne? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/diseases-conditions/hypothermia/diagnosis-treatment/drc-20352688",
+    "https://medlineplus.gov/ency/article/000038.htm",
+    "https://cdc.gov/winter-weather/prevention/index.html"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "1601",
+  "slug": "elektrik_carpmasi",
+  "title": "Elektrik Çarpması",
+  "dizi_adi": "Elektrik Çarpması",
+  "gece": 1,
+  "seed": 90161,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Arkadaşını elektrik çarpıyor. Altmış saniyen var.",
+      "prompt": "Dim bathroom with a plugged-in small appliance fallen near a wet floor, no person visible, cold light"
+    },
+    {
+      "text": "Banyoda saç kurutma makinesi suya düştü. Arkadaşın hâlâ ona tutunuyor.",
+      "prompt": "A hair dryer in a small puddle on bathroom tiles, a hand seen only as a silhouette, cold light"
+    },
+    {
+      "text": "Titriyor ve konuşamıyor. Zemin ıslak, ayakların suya değiyor.",
+      "prompt": "Wet bathroom floor reflecting a ceiling light, bare feet seen from above, tense mood"
+    },
+    {
+      "text": "Koluna uzanmak istiyorsun. Duvarda da bir sigorta paneli görüyorsun.",
+      "prompt": "First-person view of a hand reaching forward and a wall fuse panel in the corner of the frame"
+    },
+    {
+      "text": "Kimse yok. Evde yalnız ikiniz varsınız.",
+      "prompt": "An empty apartment hallway with closed doors and a single lamp, cold light"
+    },
+    {
+      "text": "Dumanı çıkan fişin kokusu odada yayılıyor. Ses de kesilmiyor.",
+      "prompt": "A faint wisp of smoke rising from a socket near a bathroom door, cold light, no person"
+    },
+    {
+      "text": "Ellerin titriyor, çünkü ne yapacağını kısa sürede seçmelisin.",
+      "prompt": "Close view of trembling hands in dim light, no face"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Önce elektriği mi keserdin, yoksa hemen kolundan mı çekerdin?",
+      "prompt": "Wide shot of a bathroom with a wall fuse box and a wet floor, cold light, faceless"
+    }
+  ],
+  "secim": {
+    "A": "Önce elektriği kes",
+    "B": "Hemen kolundan çek"
+  },
+  "caption": "Önce elektriği kesmek mi, hemen kolundan çekmek mi? Panik anında doğru sıra hayat kurtarır. ⚡⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695",
+    "https://www.sja.org.uk/first-aid-advice/electrocution/",
+    "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+}

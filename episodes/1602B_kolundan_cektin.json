@@ -1,0 +1,69 @@
+{
+  "id": "1602B",
+  "slug": "kolundan_cektin",
+  "title": "Kolundan Çektin",
+  "dizi_adi": "Elektrik Çarpması",
+  "gece": 2,
+  "dal": "B",
+  "seed": 90181,
+  "scenes": [
+    {
+      "text": "Hemen kolundan çekmeyi seçtin.",
+      "prompt": "First-person view of a hand reaching toward a sleeve in a dim wet bathroom"
+    },
+    {
+      "text": "Elin kolun yanından kaydı. Kurutma makinesinin fişi kendiliğinden çıktı.",
+      "prompt": "A wall socket with a plug pulled out and lying on tiles, cold light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Akım seni yakalamadı.",
+      "prompt": "A quiet bathroom with a plug lying loose near a drain, calm light"
+    },
+    {
+      "text": "Gerçekte akım hâlâ açıkken dokunan kişi de çarpılabilir.",
+      "prompt": "A hair dryer cord stretched across wet tiles, cold light, no person"
+    },
+    {
+      "text": "Mayo Clinic, St John Ambulance ve Better Health aynı şeyi söylüyor: önce akımı kes.",
+      "prompt": "A neat wall fuse panel closed and calm, soft light"
+    },
+    {
+      "text": "Sigortayı indir ya da fişi çek. Olmuyorsa kuru tahta bir cisimle ayır.",
+      "prompt": "A dry wooden broom handle leaning on a tiled wall, soft light"
+    },
+    {
+      "text": "Önce sigortayı indir ya da fişi çek, sonra arkadaşına yaklaş.",
+      "prompt": "A hand flipping a breaker switch, close view, soft light"
+    },
+    {
+      "text": "Su elektriği iletir. Islak zeminde kimseye dokunma.",
+      "prompt": "A glossy wet tiled floor reflecting light, no people, cold light"
+    },
+    {
+      "text": "Yüksek gerilim hatlarına en az altı metre uzak dur.",
+      "prompt": "A tall power line against evening sky, calm light, no people"
+    },
+    {
+      "text": "Bunu evde çocuğu olan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "A warm living room with a night lamp glowing, calm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Elektriği kesmeden ona dokunma",
+    "kaynak": "Mayo Clinic, St John Ambulance ve Better Health"
+  },
+  "caption": "Çoğunluk kolundan çekmeyi seçti. Ama elektrik çarpmasında asıl sıra ne? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-electrical-shock/basics/art-20056695",
+    "https://www.sja.org.uk/first-aid-advice/electrocution/",
+    "https://www.betterhealth.vic.gov.au/health/healthyliving/electric-shock"
+  ]
+}
