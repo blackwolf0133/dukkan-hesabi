@@ -243,6 +243,15 @@
       "media_id": "18110558519121386",
       "permalink": "https://www.instagram.com/reel/DgdMIumCLiF/",
       "story_id": "18119485742017949"
+    },
+    {
+      "id": "1202A",
+      "title": "Tırmandın",
+      "date": "2026-12-03",
+      "slot": "11:50",
+      "media_id": "18125375671994600",
+      "permalink": "https://www.instagram.com/reel/DgevxmizI72/",
+      "story_id": "18347866288275713"
     }
   ],
   "atlanan": [
@@ -256,6 +265,7 @@
     "802B",
     "902B",
     "1002B",
-    "1102B"
+    "1102B",
+    "1202B"
   ]
 }
