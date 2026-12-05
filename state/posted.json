@@ -279,6 +279,15 @@
       "media_id": "18085585304391945",
       "permalink": "https://www.instagram.com/reel/DgiVq9tMNT1/",
       "story_id": "18615535618066104"
+    },
+    {
+      "id": "1402A",
+      "title": "Soğuttun",
+      "date": "2026-12-05",
+      "slot": "11:50",
+      "media_id": "17870307432678002",
+      "permalink": "https://www.instagram.com/reel/Dgj5OcchlmF/",
+      "story_id": "18142217722631715"
     }
   ],
   "atlanan": [
@@ -294,6 +303,7 @@
     "1002B",
     "1102B",
     "1202B",
-    "1302B"
+    "1302B",
+    "1402B"
   ]
 }
