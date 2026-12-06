@@ -297,6 +297,15 @@
       "media_id": "17998503653847409",
       "permalink": "https://www.instagram.com/reel/Dgk6jRFhI24/",
       "story_id": "17982198714148298"
+    },
+    {
+      "id": "1502B",
+      "title": "Durdun",
+      "date": "2026-12-06",
+      "slot": "11:50",
+      "media_id": "17870191263675681",
+      "permalink": "https://www.instagram.com/reel/Dgmd7SNBJxU/",
+      "story_id": "18095423939233538"
     }
   ],
   "atlanan": [
@@ -313,6 +322,7 @@
     "1102B",
     "1202B",
     "1302B",
-    "1402B"
+    "1402B",
+    "1502A"
   ]
 }
