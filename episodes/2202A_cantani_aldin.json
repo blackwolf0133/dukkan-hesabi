@@ -1,0 +1,64 @@
+{
+  "id": "2202A",
+  "slug": "cantani_aldin",
+  "title": "Çantanı Aldın",
+  "dizi_adi": "Uçakta Tahliye",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92221,
+  "scenes": [
+    {
+      "text": "Çantanı almayı seçtin. Saniyeler akıyordu.",
+      "prompt": "A hand pulling a backpack out of an overhead bin in a hazy airplane cabin, no face"
+    },
+    {
+      "text": "Dolabı açtın, sıkışan çantayı çekmeye uğraştın.",
+      "prompt": "Close view of a backpack strap caught in an overhead bin, hands tugging, dim light"
+    },
+    {
+      "text": "Arkandaki herkes durdu. Koridor tıkandı.",
+      "prompt": "A blocked airplane aisle with silhouettes waiting behind one person, emergency lights glowing"
+    },
+    {
+      "text": "Kapıya ulaştığında arkandaki sıra iyice uzamıştı, herkes saniye kaybetmişti.",
+      "prompt": "A long line of silhouettes inside an airplane moving slowly toward an exit door, hazy light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Duman büyümedi, herkes çıktı.",
+      "prompt": "Passengers standing safely on a runway at dusk seen from behind, airplane in the distance, calm light"
+    },
+    {
+      "text": "ABD Sivil Havacılık İdaresi ve Uluslararası Hava Taşımacılığı Birliği aynı şeyi söylüyor: bütün eşyaları bırak.",
+      "prompt": "An empty airplane cabin aisle with overhead bins closed, emergency floor lights glowing, no people"
+    },
+    {
+      "text": "Tahliyede her saniye önemli. Çanta almak için duran, arkasındaki herkesi geciktirir. Eşya yenilenir, hayat yenilenmez.",
+      "prompt": "A long line of silhouettes in an airplane aisle seen from behind, one person blocking it reaching up to a bin"
+    },
+    {
+      "text": "Görevlileri dinle, kaydıraktan in ve uçaktan hemen uzaklaş.",
+      "prompt": "Passengers walking away from an airplane on a runway at dusk, seen from behind, inflated slide in the distance"
+    },
+    {
+      "text": "Bunu çok uçan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "An airplane taking off at sunrise against a golden sky, hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Bütün eşyaları bırak, hemen çık",
+    "kaynak": "FAA ve IATA"
+  },
+  "caption": "Çoğunluk çantasını aldı. Ama tahliyede bu doğru mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.faa.gov/evacuations",
+    "https://www.iata.org/en/youandiata/travelers/evacuation-safety"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2302A",
+  "slug": "gogsune_bastin",
+  "title": "Göğsüne Bastın",
+  "dizi_adi": "Yere Yığılan Adam",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92321,
+  "scenes": [
+    {
+      "text": "Ambulansı arayıp göğsüne basmayı seçtin. Doğru seçim.",
+      "prompt": "A figure seen from behind kneeling beside a person on the pavement at a bus stop, dusk, phone on the ground"
+    },
+    {
+      "text": "Telefonu hoparlöre aldın, yüz on ikiyi aradın.",
+      "prompt": "A phone lying on the pavement with its speaker glowing, dusk light, no screen text"
+    },
+    {
+      "text": "Göğsün ortasına iki elini koydun, sert ve hızlı bastın.",
+      "prompt": "Two interlocked hands pressing on the center of a coat-covered chest, seen from above, no face, dusk light"
+    },
+    {
+      "text": "Ambulans gelene kadar durmadın. Ekip işi senden devraldı.",
+      "prompt": "Paramedic silhouettes arriving at a bus stop with equipment bags, ambulance lights glowing, seen from behind"
+    },
+    {
+      "text": "Amerikan Kalp Derneği ve Amerikan Kızılhaçı aynı şeyi söylüyor: bekleme, hemen bas.",
+      "prompt": "A calm bus stop at dusk with soft streetlight, no people, no signs"
+    },
+    {
+      "text": "Yanıt vermiyor ve normal nefes almıyorsa önce yüz on ikiyi ara.",
+      "prompt": "A phone on speaker lying on the pavement next to a kneeling figure seen from behind, dusk light, no screen text"
+    },
+    {
+      "text": "Göğsün ortasına, dakikada yüz ile yüz yirmi arası, sert ve hızlı bas.",
+      "prompt": "Two hands interlocked pressing on the center of a training mannequin chest, clean bright light, no face"
+    },
+    {
+      "text": "Nabız aramakla vakit kaybetme. Yardım gelene kadar durma.",
+      "prompt": "An ambulance with flashing lights arriving on a city street at dusk, seen from a distance, no text"
+    },
+    {
+      "text": "Bunu ailende birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes walking together on a city sidewalk at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Ambulansı ara, göğsün ortasına sert ve hızlı bas",
+    "kaynak": "Amerikan Kalp Derneği ve Kızılhaç"
+  },
+  "caption": "Çoğunluk ambulansı arayıp göğsüne bastı ve haklıydı. Peki beklemek neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.heart.org/en/news/2026/06/01/when-is-the-right-time-to-perform-cpr",
+    "https://www.heart.org/en/news/2023/02/01/11-things-to-know-to-save-a-life-with-cpr",
+    "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps"
+  ]
+}

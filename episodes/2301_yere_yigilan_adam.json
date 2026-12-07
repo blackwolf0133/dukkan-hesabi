@@ -1,0 +1,57 @@
+{
+  "id": "2301",
+  "slug": "yere_yigilan_adam",
+  "title": "Yere Yığılan Adam",
+  "dizi_adi": "Yere Yığılan Adam",
+  "gece": 1,
+  "seed": 92301,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Bir adam önünde yere yığıldı. Altmış saniyen var.",
+      "prompt": "First-person view at a city bus stop looking down at a man lying on the pavement, only coat and shoes visible, dusk light"
+    },
+    {
+      "text": "Otobüs durağında bekliyordun. Yanındaki adam birden yere düştü.",
+      "prompt": "Wide shot of a bus stop at dusk with a figure collapsing to the ground seen from behind, streetlights, no signs"
+    },
+    {
+      "text": "Seslendin, omzuna dokundun. Hiç cevap yok.",
+      "prompt": "Close view of a hand tapping the shoulder of a coat on the pavement, no face, dusk light"
+    },
+    {
+      "text": "Göğsü inip kalkmıyor. Sadece ara ara hırıltılı bir nefes.",
+      "prompt": "Close view of a still coat chest on the pavement, streetlight glow, tense mood, no face"
+    },
+    {
+      "text": "Biri diyor ki: yüzüne su serp, ayılır. Ambulansı bekleyin, dokunmayın.",
+      "prompt": "A bystander silhouette holding a water bottle at a bus stop seen from behind, dusk"
+    },
+    {
+      "text": "Aklına kalp masajı geliyor. Ama ya yanlış yaparsan?",
+      "prompt": "Close view of two hands hesitating in the air above a coat on the pavement, no face, dramatic light"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Ambulansı arayıp göğsüne mi basardın, yoksa su serpip ambulansı mı beklerdin?",
+      "prompt": "Wide shot from above of a bus stop at dusk with a small crowd of silhouettes around a person on the ground"
+    }
+  ],
+  "secim": {
+    "A": "Ambulansı ara, göğsüne bas",
+    "B": "Su serp, ambulansı bekle"
+  },
+  "caption": "Durakta bir adam yere yığıldı, nefes almıyor gibi. Su serpip beklemek mi, göğsüne basmak mı? ❤️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.heart.org/en/news/2026/06/01/when-is-the-right-time-to-perform-cpr",
+    "https://www.heart.org/en/news/2023/02/01/11-things-to-know-to-save-a-life-with-cpr",
+    "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps"
+  ]
+}

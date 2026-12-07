@@ -1,0 +1,56 @@
+{
+  "id": "2101",
+  "slug": "kaynar_su",
+  "title": "Kaynar Su",
+  "dizi_adi": "Kaynar Su",
+  "gece": 1,
+  "seed": 92101,
+  "sure_sn": 10,
+  "kanca_yazi": "On saniyen var.",
+  "scenes": [
+    {
+      "text": "Kaynar su eline döküldü. On saniyen var.",
+      "prompt": "First-person view in a kitchen of a kettle tipping over a hand on the counter, splashing steam, dramatic morning light, no injury detail"
+    },
+    {
+      "text": "Mutfakta çay demliyordun. Çaydanlık elinden kaydı.",
+      "prompt": "A Turkish double teapot sliding on a stove in a warm kitchen, steam rising, motion blur, no people visible"
+    },
+    {
+      "text": "Elinin üstü bir anda kızardı, zonklamaya başladı.",
+      "prompt": "Close view of the back of a hand held up in a kitchen, skin slightly pink, steam in the background, no face"
+    },
+    {
+      "text": "Evdeki herkesin bildiği yöntem geliyor aklına: diş macunu sür, iz kalmaz.",
+      "prompt": "A toothpaste tube on a bathroom shelf glowing like a tempting idea, soft light, no labels"
+    },
+    {
+      "text": "Lavabo iki adım ötende. Musluktan serin su akıyor.",
+      "prompt": "A kitchen sink with cool water running from the tap, two steps away from the stove, bright light"
+    },
+    {
+      "text": "Acı her saniye biraz daha artıyor, elin titriyor.",
+      "prompt": "Close view of a hand clenching near a steaming kettle, warm dramatic light, no face"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Elini uzun süre serin suya mı tutardın, yoksa hemen diş macunu mu sürerdin?",
+      "prompt": "Wide kitchen shot seen from behind a figure standing between a running sink and a bathroom door, morning light"
+    }
+  ],
+  "secim": {
+    "A": "Yirmi dakika serin suya tut",
+    "B": "Hemen diş macunu sür"
+  },
+  "caption": "Kaynar su eline döküldü. Herkesin bildiği diş macunu mu, yoksa musluk mu? 🫖⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/burns"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "2002B",
+  "slug": "paralel_yuzdun",
+  "title": "Paralel Yüzdün",
+  "dizi_adi": "Akıntıya Kapıldın",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92022,
+  "scenes": [
+    {
+      "text": "Kıyıya paralel yüzmeyi seçtin. Doğru seçim.",
+      "prompt": "Aerial view of a swimmer moving sideways along the beach, parallel to the shore, bright blue sea"
+    },
+    {
+      "text": "Akıntıyla savaşmadın, kıyı boyunca yana doğru yüzdün.",
+      "prompt": "A swimmer seen from behind swimming calmly sideways, the beach on the right side, gentle sunlight"
+    },
+    {
+      "text": "Birkaç kulaç sonra çekiş birden azaldı.",
+      "prompt": "Calmer turquoise water around a swimmer seen from above, the rough channel behind them"
+    },
+    {
+      "text": "Dalgalar seni artık kıyıya itiyordu. Açılı yüzüp kuma çıktın.",
+      "prompt": "A figure walking out of gentle waves onto the sand seen from behind, golden afternoon light"
+    },
+    {
+      "text": "ABD Ulusal Okyanus ve Atmosfer İdaresi açık söylüyor: akıntıyla savaşma, kıyıya paralel yüz.",
+      "prompt": "Aerial view of a sandy beach with a narrow darker channel of water flowing out to sea between breaking waves, bright daylight, no people"
+    },
+    {
+      "text": "Akıntı dar bir şerittir. Şeritten çıkınca açılı yüzerek kıyıya dön.",
+      "prompt": "Aerial view of a swimmer moving sideways along the beach out of a narrow current channel, tiny figure, bright sea"
+    },
+    {
+      "text": "Biri akıntıdaysa sen suya girme. Ona yüzen bir şey at, yardım çağır.",
+      "prompt": "A ring buoy flying through the air toward the sea from a beach, seen from behind the thrower, bright daylight"
+    },
+    {
+      "text": "Yorulursan sırtüstü süzül, el salla, yardım iste.",
+      "prompt": "A swimmer floating on their back in calm blue water, one arm raised, seen from above, no face detail"
+    },
+    {
+      "text": "Bunu tatile giden birine gönder. O yirmi saniye ona lazım olabilir.",
+      "prompt": "A peaceful beach at sunset with gentle waves and a lifeguard tower silhouette, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Akıntıyla savaşma, kıyıya paralel yüz",
+    "kaynak": "NOAA (ABD Okyanus İdaresi)"
+  },
+  "caption": "Çoğunluk kıyıya paralel yüzdü ve haklıydı. Peki düz yüzmek neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://oceanservice.noaa.gov/facts/ripcurrent.html",
+    "https://nhc.noaa.gov/rip-currents/survive.html",
+    "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/how-do-i-escape-rip-currents"
+  ]
+}

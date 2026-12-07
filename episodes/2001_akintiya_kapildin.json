@@ -1,0 +1,57 @@
+{
+  "id": "2001",
+  "slug": "akintiya_kapildin",
+  "title": "Akıntıya Kapıldın",
+  "dizi_adi": "Akıntıya Kapıldın",
+  "gece": 1,
+  "seed": 92001,
+  "sure_sn": 20,
+  "kanca_yazi": "Yirmi saniyen var.",
+  "scenes": [
+    {
+      "text": "Akıntı seni açığa çekiyor. Yirmi saniyen var.",
+      "prompt": "First-person view from the water looking back at a sunny beach that is moving farther away, waves around, dramatic light"
+    },
+    {
+      "text": "Yaz tatili, kalabalık bir plaj. Serin suda biraz açıldın, keyifliydi.",
+      "prompt": "Wide shot of a crowded summer beach with tiny distant figures and umbrellas, a swimmer far out in the sea seen from behind"
+    },
+    {
+      "text": "Bir anda kıyı uzaklaşmaya başladı. Ayakların kumu bulamıyor.",
+      "prompt": "Underwater view of legs treading water above a deep blue drop, sunlight rays, no face"
+    },
+    {
+      "text": "Kıyıya doğru kulaç atıyorsun ama hiç ilerlemiyorsun.",
+      "prompt": "A swimmer seen from behind swimming hard toward a distant beach, foamy water pulling the other way"
+    },
+    {
+      "text": "Kolların yanıyor, nefesin hızlanıyor, panik başlıyor.",
+      "prompt": "Close view of arms splashing in choppy water, sun glare, no face"
+    },
+    {
+      "text": "Kıyı tam önünde. İçinden bir ses: var gücünle düz yüz!",
+      "prompt": "First-person view of a beach straight ahead across rough water, the shore looking close but unreachable"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Kıyıya doğru var gücünle mi yüzerdin, yoksa kıyıya paralel mi yüzerdin?",
+      "prompt": "Aerial view of a lone swimmer in a narrow current channel off a sunny beach, waves breaking on both sides"
+    }
+  ],
+  "secim": {
+    "A": "Kıyıya doğru var gücünle yüz",
+    "B": "Kıyıya paralel yüz"
+  },
+  "caption": "Akıntı seni açığa çekiyor, kıyı tam önünde. Var gücünle düz mü yüzersin, yoksa yana mı? 🌊⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://oceanservice.noaa.gov/facts/ripcurrent.html",
+    "https://nhc.noaa.gov/rip-currents/survive.html",
+    "https://www.nesdis.noaa.gov/about/k-12-education/oceans-coasts/how-do-i-escape-rip-currents"
+  ]
+}

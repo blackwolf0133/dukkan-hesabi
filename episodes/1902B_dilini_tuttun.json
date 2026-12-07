@@ -1,0 +1,68 @@
+{
+  "id": "1902B",
+  "slug": "dilini_tuttun",
+  "title": "Dilini Tuttun",
+  "dizi_adi": "Nöbet Geçiren Arkadaş",
+  "gece": 2,
+  "dal": "B",
+  "seed": 91922,
+  "scenes": [
+    {
+      "text": "Ağzını açıp dilini tutmayı seçtin.",
+      "prompt": "Close view of hands hovering uncertainly near the head of a person lying on grass, hair only visible, tense light"
+    },
+    {
+      "text": "Kasılan çeneyi açmaya uğraştın. Kaşık dişlere çarptı.",
+      "prompt": "Close view of a metal spoon held in a trembling hand above the grass, motion blur, no face"
+    },
+    {
+      "text": "Bu sırada başı sert banka iyice yaklaştı.",
+      "prompt": "Low angle of a park bench leg very close to a figure's hair on the grass, tense dramatic light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Nöbet iki dakikada kendiliğinden durdu.",
+      "prompt": "A calm park after the moment, a figure sitting up on the grass seen from behind, friend beside them, soft light"
+    },
+    {
+      "text": "Gerçekte bu, nöbette en yaygın ve en tehlikeli yanılgı.",
+      "prompt": "A metal spoon lying on the grass in a park, dramatic side light, no people"
+    },
+    {
+      "text": "ABD Hastalık Kontrol Merkezi ve Amerikan Kızılhaçı aynı şeyi söylüyor: ağzına hiçbir şey sokma.",
+      "prompt": "A calm park path at golden hour with a folded jacket lying on the grass, no people, soft light"
+    },
+    {
+      "text": "Dil yutulmaz. Ağza sokulan kaşık ya da parmak dişlere ve çeneye zarar verir.",
+      "prompt": "A metal spoon lying unused on a park bench, soft focus background, warm light, no people"
+    },
+    {
+      "text": "Etrafı boşalt, başının altına yumuşak bir şey koy, onu tutup bastırma.",
+      "prompt": "Hands placing a rolled-up jacket on the grass like a pillow, seen from above, no face, soft daylight"
+    },
+    {
+      "text": "Süreyi tut. Beş dakikayı geçerse hemen yüz on ikiyi ara.",
+      "prompt": "Close view of a wristwatch on a wrist held near the grass, park background, soft daylight, no face"
+    },
+    {
+      "text": "Bunu öğretmen olan birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "A quiet park at sunset with two figures walking away side by side seen from behind, hopeful warm light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Etrafı boşalt, yan çevir; ağza bir şey sokma",
+    "kaynak": "CDC ve Amerikan Kızılhaçı"
+  },
+  "caption": "Çoğunluk ağzını açıp dilini tutmayı seçti. Ama nöbette doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/seizures"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "2102A",
+  "slug": "suya_tuttun",
+  "title": "Suya Tuttun",
+  "dizi_adi": "Kaynar Su",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92121,
+  "scenes": [
+    {
+      "text": "Elini serin suya tutmayı seçtin. Doğru seçim.",
+      "prompt": "Close view of a hand under cool running tap water in a kitchen sink, bright clean light, no face"
+    },
+    {
+      "text": "Musluğu açtın, elini akan suyun altına koydun.",
+      "prompt": "A hand resting under a gentle stream of tap water, droplets sparkling, morning light"
+    },
+    {
+      "text": "Saate baktın ve yirmi dakika boyunca çekmedin.",
+      "prompt": "A kitchen wall clock above a running sink, soft morning light, no numbers readable"
+    },
+    {
+      "text": "Zonklama azaldı. Yanığı temiz bir streç filmle gevşekçe örttün.",
+      "prompt": "A hand loosely covered with clear cling film resting on a kitchen towel, soft light, no face"
+    },
+    {
+      "text": "Birleşik Krallık Sağlık Servisi ve İngiliz Kızılhaçı aynı şeyi söylüyor: en az yirmi dakika serin akan su.",
+      "prompt": "A kitchen sink with cool water running from the tap in soft morning light, steam-free, no people"
+    },
+    {
+      "text": "Diş macunu, tereyağı ya da krem yanığı soğutmaz. Buz da koyma.",
+      "prompt": "A tube of toothpaste, a butter dish and an ice tray left unused on a kitchen counter, soft light, no labels"
+    },
+    {
+      "text": "Yanığın yakınındaki yüzük ve bileziği çıkar, ama yapışan kumaşa dokunma.",
+      "prompt": "Close view of a ring placed on a kitchen counter next to running water, soft light, no face"
+    },
+    {
+      "text": "Yanık büyükse, yüzdeyse ya da küçük bir çocuktaysa doktora git.",
+      "prompt": "A calm hospital entrance at dusk with warm light from the doors, seen from a distance, no signs"
+    },
+    {
+      "text": "Bunu mutfakta çok vakit geçiren birine gönder. O on saniye ona lazım olabilir.",
+      "prompt": "A cozy kitchen at sunset with a teapot on the stove and warm light, no people"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Yirmi dakika serin akan su; macun sürme",
+    "kaynak": "NHS ve İngiliz Kızılhaçı"
+  },
+  "caption": "Çoğunluk elini serin suya tuttu ve haklıydı. Peki diş macunu neden işe yaramaz? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/burns"
+  ]
+}

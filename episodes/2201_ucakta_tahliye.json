@@ -1,0 +1,56 @@
+{
+  "id": "2201",
+  "slug": "ucakta_tahliye",
+  "title": "Uçakta Tahliye",
+  "dizi_adi": "Uçakta Tahliye",
+  "gece": 1,
+  "seed": 92201,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Uçakta tahliye başladı. Altmış saniyen var.",
+      "prompt": "First-person view from an airplane seat of a cabin with dim emergency lights and passengers standing up in the aisle, seen from behind"
+    },
+    {
+      "text": "Sert bir inişten sonra uçak pistte durdu.",
+      "prompt": "An airliner stopped on a runway at dusk after a hard landing, emergency vehicles approaching with flashing lights, wide shot"
+    },
+    {
+      "text": "Kabinde hafif bir duman kokusu var. Görevliler bağırıyor: kemerleri çözün, çıkın!",
+      "prompt": "Light haze in an airplane cabin, a cabin crew silhouette pointing toward an exit, passengers seen from behind"
+    },
+    {
+      "text": "Dizüstü bilgisayarın ve pasaportun, üstteki dolapta, çantanın içinde.",
+      "prompt": "Close view of an overhead bin above airplane seats with a backpack inside, dim cabin light"
+    },
+    {
+      "text": "Dolabın kapağı tam başının üstünde, bir uzanma mesafesinde.",
+      "prompt": "A hand reaching up toward an overhead bin latch in an airplane cabin, no face, tense light"
+    },
+    {
+      "text": "Arkanda insanlar koridora doluşuyor, biri seni omzundan itiyor.",
+      "prompt": "Airplane aisle crowded with silhouettes seen from the front row looking back, emergency floor lights glowing"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Çantanı alıp mı çıkardın, yoksa her şeyi bırakıp hemen mi çıkardın?",
+      "prompt": "An open airplane door with an inflated slide outside at dusk, seen from inside the cabin"
+    }
+  ],
+  "secim": {
+    "A": "Çantanı al, sonra çık",
+    "B": "Her şeyi bırak, hemen çık"
+  },
+  "caption": "Uçak pistte durdu, kabinde duman kokusu var. Bilgisayarın ve pasaportun dolapta. Alır mıydın? ✈️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.faa.gov/evacuations",
+    "https://www.iata.org/en/youandiata/travelers/evacuation-safety"
+  ]
+}

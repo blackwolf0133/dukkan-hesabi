@@ -1,0 +1,68 @@
+{
+  "id": "2102B",
+  "slug": "macun_surdun",
+  "title": "Macun Sürdün",
+  "dizi_adi": "Kaynar Su",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92122,
+  "scenes": [
+    {
+      "text": "Hemen diş macunu sürmeyi seçtin.",
+      "prompt": "A hand squeezing a plain toothpaste tube in a bathroom, soft light, no labels, no face"
+    },
+    {
+      "text": "İlk saniye serinlik verdi. Sonra yanma geri geldi.",
+      "prompt": "Close view of a hand with a thin white layer on its back, held up in warm light, no face"
+    },
+    {
+      "text": "Macun yanığı soğutmadı. Acı uzun süre geçmedi.",
+      "prompt": "A figure seen from behind sitting at a kitchen table holding their hand, evening light"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Yanık yüzeyseldi.",
+      "prompt": "A calm kitchen in the evening with a cup of tea on the table, soft warm light, no people"
+    },
+    {
+      "text": "Gerçekte bu, mutfaktaki en yaygın yanılgı.",
+      "prompt": "A toothpaste tube lying on a kitchen counter under dramatic side light, no labels"
+    },
+    {
+      "text": "Birleşik Krallık Sağlık Servisi ve İngiliz Kızılhaçı aynı şeyi söylüyor: en az yirmi dakika serin akan su.",
+      "prompt": "A kitchen sink with cool water running from the tap in soft morning light, steam-free, no people"
+    },
+    {
+      "text": "Diş macunu, tereyağı ya da krem yanığı soğutmaz. Buz da koyma.",
+      "prompt": "A tube of toothpaste, a butter dish and an ice tray left unused on a kitchen counter, soft light, no labels"
+    },
+    {
+      "text": "Yanığın yakınındaki yüzük ve bileziği çıkar, ama yapışan kumaşa dokunma.",
+      "prompt": "Close view of a ring placed on a kitchen counter next to running water, soft light, no face"
+    },
+    {
+      "text": "Yanık büyükse, yüzdeyse ya da küçük bir çocuktaysa doktora git.",
+      "prompt": "A calm hospital entrance at dusk with warm light from the doors, seen from a distance, no signs"
+    },
+    {
+      "text": "Bunu mutfakta çok vakit geçiren birine gönder. O on saniye ona lazım olabilir.",
+      "prompt": "A cozy kitchen at sunset with a teapot on the stove and warm light, no people"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Yirmi dakika serin akan su; macun sürme",
+    "kaynak": "NHS ve İngiliz Kızılhaçı"
+  },
+  "caption": "Çoğunluk diş macunu sürdü. Ama yanıkta doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nhs.uk/conditions/burns-and-scalds/treatment/",
+    "https://www.redcross.org.uk/first-aid/learn-first-aid/burns"
+  ]
+}

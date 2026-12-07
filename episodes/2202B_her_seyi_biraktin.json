@@ -1,0 +1,60 @@
+{
+  "id": "2202B",
+  "slug": "her_seyi_biraktin",
+  "title": "Her Şeyi Bıraktın",
+  "dizi_adi": "Uçakta Tahliye",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92222,
+  "scenes": [
+    {
+      "text": "Her şeyi bırakıp çıkmayı seçtin. Doğru seçim.",
+      "prompt": "A figure seen from behind walking quickly down an airplane aisle toward a bright exit, emergency lights"
+    },
+    {
+      "text": "Kemerini çözdün, dolaba hiç bakmadın ve hemen koridora çıktın.",
+      "prompt": "Close view of an airplane seatbelt being unbuckled, hands only, dim cabin light"
+    },
+    {
+      "text": "Görevlinin gösterdiği kapıya yürüdün ve kaydıraktan indin.",
+      "prompt": "A figure sliding down an inflated evacuation slide at dusk, seen from behind, runway lights"
+    },
+    {
+      "text": "Uçaktan koşarak uzaklaştın. Arkandakiler de saniyeler içinde dışarıdaydı.",
+      "prompt": "Passengers walking away from an airliner on a runway at dusk, seen from behind, fire trucks nearby"
+    },
+    {
+      "text": "ABD Sivil Havacılık İdaresi ve Uluslararası Hava Taşımacılığı Birliği aynı şeyi söylüyor: bütün eşyaları bırak.",
+      "prompt": "An empty airplane cabin aisle with overhead bins closed, emergency floor lights glowing, no people"
+    },
+    {
+      "text": "Tahliyede her saniye önemli. Çanta almak için duran, arkasındaki herkesi geciktirir. Eşya yenilenir, hayat yenilenmez.",
+      "prompt": "A long line of silhouettes in an airplane aisle seen from behind, one person blocking it reaching up to a bin"
+    },
+    {
+      "text": "Görevlileri dinle, kaydıraktan in ve uçaktan hemen uzaklaş.",
+      "prompt": "Passengers walking away from an airplane on a runway at dusk, seen from behind, inflated slide in the distance"
+    },
+    {
+      "text": "Bunu çok uçan birine gönder. O altmış saniye ona lazım olabilir.",
+      "prompt": "An airplane taking off at sunrise against a golden sky, hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Bütün eşyaları bırak, hemen çık",
+    "kaynak": "FAA ve IATA"
+  },
+  "caption": "Çoğunluk her şeyi bırakıp çıktı ve haklıydı. Peki çanta almak neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.faa.gov/evacuations",
+    "https://www.iata.org/en/youandiata/travelers/evacuation-safety"
+  ]
+}

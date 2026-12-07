@@ -1,0 +1,64 @@
+{
+  "id": "1902A",
+  "slug": "yan_cevirdin",
+  "title": "Yan Çevirdin",
+  "dizi_adi": "Nöbet Geçiren Arkadaş",
+  "gece": 2,
+  "dal": "A",
+  "seed": 91921,
+  "scenes": [
+    {
+      "text": "Etrafı boşaltıp yanına çevirmeyi seçtin. Doğru seçim.",
+      "prompt": "Hands moving a heavy bag and stones away from a person lying on the grass, only hands visible, park, warm light"
+    },
+    {
+      "text": "Bankı ve taşları uzaklaştırdın, başının altına montunu koydun.",
+      "prompt": "A folded jacket placed under the head of a person lying on grass, seen from behind the head, hair only, soft light"
+    },
+    {
+      "text": "Saate baktın. Nöbet iki dakikada yavaşladı ve durdu.",
+      "prompt": "A wristwatch on a wrist in the foreground, a calm park in the background, soft daylight, no face"
+    },
+    {
+      "text": "Arkadaşını yan yatırdın. Nefesi rahatladı, yavaşça kendine geldi.",
+      "prompt": "A person lying on their side on the grass in a recovery position seen from behind, a friend kneeling nearby, gentle golden light"
+    },
+    {
+      "text": "ABD Hastalık Kontrol Merkezi ve Amerikan Kızılhaçı aynı şeyi söylüyor: ağzına hiçbir şey sokma.",
+      "prompt": "A calm park path at golden hour with a folded jacket lying on the grass, no people, soft light"
+    },
+    {
+      "text": "Dil yutulmaz. Ağza sokulan kaşık ya da parmak dişlere ve çeneye zarar verir.",
+      "prompt": "A metal spoon lying unused on a park bench, soft focus background, warm light, no people"
+    },
+    {
+      "text": "Etrafı boşalt, başının altına yumuşak bir şey koy, onu tutup bastırma.",
+      "prompt": "Hands placing a rolled-up jacket on the grass like a pillow, seen from above, no face, soft daylight"
+    },
+    {
+      "text": "Süreyi tut. Beş dakikayı geçerse hemen yüz on ikiyi ara.",
+      "prompt": "Close view of a wristwatch on a wrist held near the grass, park background, soft daylight, no face"
+    },
+    {
+      "text": "Bunu öğretmen olan birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "A quiet park at sunset with two figures walking away side by side seen from behind, hopeful warm light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Etrafı boşalt, yan çevir; ağza bir şey sokma",
+    "kaynak": "CDC ve Amerikan Kızılhaçı"
+  },
+  "caption": "Çoğunluk etrafı boşaltıp yan çevirdi ve haklıydı. Peki ağzına kaşık sokmak neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/seizures"
+  ]
+}

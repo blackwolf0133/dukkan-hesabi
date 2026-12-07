@@ -1,0 +1,56 @@
+{
+  "id": "1901",
+  "slug": "nobet_geciren",
+  "title": "Nöbet Geçiren Arkadaş",
+  "dizi_adi": "Nöbet Geçiren Arkadaş",
+  "gece": 1,
+  "seed": 91901,
+  "sure_sn": 30,
+  "kanca_yazi": "Otuz saniyen var.",
+  "scenes": [
+    {
+      "text": "Arkadaşın yere düştü, kasılıyor. Otuz saniyen var.",
+      "prompt": "First-person view in a sunny park looking down at a friend lying on the grass beside a path, only legs and sneakers visible, dramatic lighting"
+    },
+    {
+      "text": "Parkta yürüyordunuz. Bir anda durdu ve yere yığıldı.",
+      "prompt": "Wide shot of a park path with a figure collapsing onto the grass seen from behind, autumn trees, afternoon light"
+    },
+    {
+      "text": "Kolları ve bacakları kasılıp gevşiyor. Hemen yanında sert bir bank var.",
+      "prompt": "A wooden park bench with sharp metal legs right next to a figure lying on the grass, only shoes and jacket sleeves visible, tense lighting"
+    },
+    {
+      "text": "Toplanan biri bağırıyor: dilini yutacak, hemen ağzını aç!",
+      "prompt": "A small crowd of silhouettes gathering on a park path seen from behind, one pointing, dramatic afternoon light"
+    },
+    {
+      "text": "Bir başkası çantasından bir kaşık çıkarıyor.",
+      "prompt": "Close view of a hand pulling a metal spoon out of a bag, park background, no face"
+    },
+    {
+      "text": "Sen ise yerdeki taşları ve banka çarpabilecek başını görüyorsun.",
+      "prompt": "Close view of small stones and a bench leg on the grass in a park, shallow depth of field, tense light"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Etrafı boşaltıp yanına mı çevirirdin, yoksa ağzını açıp dilini mi tutardın?",
+      "prompt": "Wide park scene from above with a group of silhouettes around a person lying on the grass, long afternoon shadows"
+    }
+  ],
+  "secim": {
+    "A": "Etrafı boşalt, yanına çevir",
+    "B": "Ağzını aç, dilini tut"
+  },
+  "caption": "Arkadaşın parkta nöbet geçiriyor, herkes 'dilini yutacak' diye bağırıyor. Sen ne yapardın? 🫨⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.cdc.gov/epilepsy/first-aid-for-seizures/index.html",
+    "https://www.redcross.org/take-a-class/resources/learn-first-aid/seizures"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "2302B",
+  "slug": "su_serptin",
+  "title": "Su Serptin",
+  "dizi_adi": "Yere Yığılan Adam",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92322,
+  "scenes": [
+    {
+      "text": "Yüzüne su serpip ambulansı beklemeyi seçtin.",
+      "prompt": "A hand holding a water bottle above a person lying at a bus stop, only coat visible, dusk light"
+    },
+    {
+      "text": "Su işe yaramadı. Adam hâlâ hiç tepki vermiyordu.",
+      "prompt": "A water bottle lying on the pavement next to a still coat, streetlight glow, tense mood"
+    },
+    {
+      "text": "Neyse ki yoldan geçen bir hemşire hemen göğsüne basmaya başladı.",
+      "prompt": "A figure seen from behind kneeling and doing chest compressions at a bus stop at dusk, hands only visible"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Ambulans gelip işi devraldı.",
+      "prompt": "An ambulance with flashing lights parked at a bus stop at night, seen from a distance, no text"
+    },
+    {
+      "text": "Gerçekte beklemek, kalbi duran biri için en tehlikeli yol.",
+      "prompt": "An empty bus stop bench under a streetlight at night, quiet dramatic mood, no signs"
+    },
+    {
+      "text": "Amerikan Kalp Derneği ve Amerikan Kızılhaçı aynı şeyi söylüyor: bekleme, hemen bas.",
+      "prompt": "A calm bus stop at dusk with soft streetlight, no people, no signs"
+    },
+    {
+      "text": "Yanıt vermiyor ve normal nefes almıyorsa önce yüz on ikiyi ara.",
+      "prompt": "A phone on speaker lying on the pavement next to a kneeling figure seen from behind, dusk light, no screen text"
+    },
+    {
+      "text": "Göğsün ortasına, dakikada yüz ile yüz yirmi arası, sert ve hızlı bas.",
+      "prompt": "Two hands interlocked pressing on the center of a training mannequin chest, clean bright light, no face"
+    },
+    {
+      "text": "Nabız aramakla vakit kaybetme. Yardım gelene kadar durma.",
+      "prompt": "An ambulance with flashing lights arriving on a city street at dusk, seen from a distance, no text"
+    },
+    {
+      "text": "Bunu ailende birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes walking together on a city sidewalk at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Ambulansı ara, göğsün ortasına sert ve hızlı bas",
+    "kaynak": "Amerikan Kalp Derneği ve Kızılhaç"
+  },
+  "caption": "Çoğunluk su serpip ambulansı bekledi. Ama kalbi duran biri için doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.heart.org/en/news/2026/06/01/when-is-the-right-time-to-perform-cpr",
+    "https://www.heart.org/en/news/2023/02/01/11-things-to-know-to-save-a-life-with-cpr",
+    "https://www.redcross.org/take-a-class/cpr/performing-cpr/cpr-steps"
+  ]
+}
