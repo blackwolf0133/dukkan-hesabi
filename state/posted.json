@@ -315,6 +315,15 @@
       "media_id": "18084499838534731",
       "permalink": "https://www.instagram.com/reel/DgnfQuvhUfS/",
       "story_id": "18142700845630655"
+    },
+    {
+      "id": "1602A",
+      "title": "Elektriği Kestin",
+      "date": "2026-12-07",
+      "slot": "11:50",
+      "media_id": "17975222187198873",
+      "permalink": "https://www.instagram.com/reel/DgpC5CYByG6/",
+      "story_id": "18113925095630964"
     }
   ],
   "atlanan": [
@@ -332,6 +341,7 @@
     "1202B",
     "1302B",
     "1402B",
-    "1502A"
+    "1502A",
+    "1602B"
   ]
 }
