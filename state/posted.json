@@ -333,6 +333,15 @@
       "media_id": "18218057590363564",
       "permalink": "https://www.instagram.com/reel/DgqEGmOiDyo/",
       "story_id": "17957858472317956"
+    },
+    {
+      "id": "1702A",
+      "title": "Ovdun",
+      "date": "2026-12-08",
+      "slot": "11:50",
+      "media_id": "18363254443219880",
+      "permalink": "https://www.instagram.com/reel/DgrowNmBVim/",
+      "story_id": "18118817882026307"
     }
   ],
   "atlanan": [
@@ -351,6 +360,7 @@
     "1302B",
     "1402B",
     "1502A",
-    "1602B"
+    "1602B",
+    "1702B"
   ]
 }
