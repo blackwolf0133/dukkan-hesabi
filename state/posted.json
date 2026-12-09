@@ -351,6 +351,15 @@
       "media_id": "18115727336234626",
       "permalink": "https://www.instagram.com/reel/Dgso8cDS9XK/",
       "story_id": "17920707093550151"
+    },
+    {
+      "id": "1802A",
+      "title": "Yürüdün",
+      "date": "2026-12-09",
+      "slot": "11:50",
+      "media_id": "17902217043615442",
+      "permalink": "https://www.instagram.com/reel/DguOPLbTCW6/",
+      "story_id": "18363996826169636"
     }
   ],
   "atlanan": [
@@ -370,6 +379,7 @@
     "1402B",
     "1502A",
     "1602B",
-    "1702B"
+    "1702B",
+    "1802B"
   ]
 }
