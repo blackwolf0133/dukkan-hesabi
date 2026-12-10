@@ -1,0 +1,65 @@
+{
+  "id": "2702B",
+  "slug": "geri_dondun",
+  "title": "Geri Döndün",
+  "dizi_adi": "Su Basmış Yol",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92722,
+  "scenes": [
+    {
+      "text": "Geri dönüp başka yol bulmayı seçtin. Doğru seçim.",
+      "prompt": "A car seen from behind turning around on a wet road at night, headlights sweeping, rain"
+    },
+    {
+      "text": "Kornalara aldırmadın, arabayı geri çevirdin.",
+      "prompt": "First-person view through a rainy windshield as the car turns away from a flooded underpass"
+    },
+    {
+      "text": "Yarım saat geç kaldın ama yüksek yoldan eve vardın.",
+      "prompt": "A car on a raised road at night with streetlights reflecting on wet asphalt, seen from behind"
+    },
+    {
+      "text": "Ertesi gün o alt geçitte mahsur kalan arabaların haberi çıktı.",
+      "prompt": "A flooded underpass in morning light with still muddy water, no cars, no people, no text"
+    },
+    {
+      "text": "Amerikan Ulusal Hava Durumu Servisi aynı şeyi söylüyor: geri dön, boğulma.",
+      "prompt": "A calm road after rain at sunrise with puddles reflecting the sky, no people, no signs"
+    },
+    {
+      "text": "On beş santim su, lastiklerin yolla temasını kesebilir.",
+      "prompt": "Close view of a car tire touching shallow water on asphalt, soft light"
+    },
+    {
+      "text": "Otuz santim akan su bir arabayı yüzdürebilir.",
+      "prompt": "Wide view of moving brown floodwater across a road, overcast light, no cars"
+    },
+    {
+      "text": "Suyun altında yol çökmüş olabilir. Asla suyla kaplı yola girme.",
+      "prompt": "A cracked road edge partly under shallow water, overcast light, no signs"
+    },
+    {
+      "text": "Bunu her gün araba kullanan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on a dry country road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Suya girme, geri dön ve başka yol bul",
+    "kaynak": "ABD Ulusal Hava Durumu Servisi (NOAA)"
+  },
+  "caption": "Çoğunluk geri dönüp başka yol buldu ve haklıydı. Peki geçmek neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.weather.gov/safety/flood-during",
+    "https://www.weather.gov/ffc/flood_awareness_tadd",
+    "https://www.noaa.gov/jetstream/thunderstorms/flood"
+  ]
+}

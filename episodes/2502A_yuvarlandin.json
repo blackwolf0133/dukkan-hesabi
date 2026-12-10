@@ -1,0 +1,68 @@
+{
+  "id": "2502A",
+  "slug": "yuvarlandin",
+  "title": "Yuvarlandın",
+  "dizi_adi": "Elbisen Alev Aldı",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92521,
+  "scenes": [
+    {
+      "text": "Durup yere yatıp yuvarlanmayı seçtin. Doğru seçim.",
+      "prompt": "A figure seen from behind dropping to the grass in a backyard at night, firelight glow"
+    },
+    {
+      "text": "Yüzünü ellerinle kapattın, çimenlerde yuvarlandın.",
+      "prompt": "Close view of hands covering a head while rolling on grass at night, no face visible"
+    },
+    {
+      "text": "Birkaç saniyede alev söndü. Kolunu soğuk suyun altına tuttun.",
+      "prompt": "Close view of a sweater sleeve under a running garden tap at night, cool blue light, no skin"
+    },
+    {
+      "text": "Sonra yanığa baktırmak için doktora gittin.",
+      "prompt": "A calm backyard at night with the grill cover closed and soft garden lights, no people"
+    },
+    {
+      "text": "İtfaiye uzmanları aynı şeyi söylüyor: koşma, kollarını sallama.",
+      "prompt": "A calm backyard at dusk with soft garden lights, no people, no signs"
+    },
+    {
+      "text": "Dur. Yere yat. Yüzünü ellerinle kapat.",
+      "prompt": "Close view of two hands covering a head of hair on green grass, soft light, no face"
+    },
+    {
+      "text": "Alev sönene kadar ileri geri yuvarlan. Battaniye varsa onunla boğ.",
+      "prompt": "A folded thick blanket lying on green grass in soft evening light"
+    },
+    {
+      "text": "Sonra yanığı en az on dakika akan soğuk suyla soğut. Buz ya da diş macunu sürme.",
+      "prompt": "Cool water running from a garden tap at dusk, calm mood"
+    },
+    {
+      "text": "Yere yatamayan biri yanıyorsa, onu kalın bir battaniyeye sar ve alevi boğ.",
+      "prompt": "Two hands holding open a thick wool blanket in a backyard at dusk, soft light, no face"
+    },
+    {
+      "text": "Bunu çocuğu olan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes sitting around a small garden table at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Dur, yere yat, yüzünü kapat ve yuvarlan",
+    "kaynak": "ABD İtfaiye İdaresi ve San Jose İtfaiyesi"
+  },
+  "caption": "Çoğunluk durup yere yattı ve yuvarlandı, haklıydı. Peki koşmak neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html",
+    "https://www.sanjoseca.gov/your-government/departments-offices/fire-department/public-education/fire-prevention/stop-drop-roll"
+  ]
+}

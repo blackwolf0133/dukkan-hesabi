@@ -1,0 +1,65 @@
+{
+  "id": "2602B",
+  "slug": "kusturdun",
+  "title": "Kusturdun",
+  "dizi_adi": "Çamaşır Suyu",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92622,
+  "scenes": [
+    {
+      "text": "Önce kusturmaya çalışmayı seçtin.",
+      "prompt": "A figure seen from behind kneeling beside a small child in a bathroom, tense light"
+    },
+    {
+      "text": "Kardeşin öğürdü, ağladı. Bir şey çıkmadı.",
+      "prompt": "Close view of a small child's hands gripping a towel on a tiled floor, no face"
+    },
+    {
+      "text": "Sonunda yüz on ikiyi aradın. Görevli hemen durdurdu.",
+      "prompt": "A phone on speaker on a bathroom sink with a soft glow, no screen text"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte yakıcı madde kusturulunca yemek borusunu ikinci kez yakar.",
+      "prompt": "An empty bathroom with a closed cabinet and soft light, quiet mood, no text"
+    },
+    {
+      "text": "Sağlık Bakanlığı ve Amerikan Ulusal Tıp Kütüphanesi aynı şeyi söylüyor: kusturma.",
+      "prompt": "A calm, clean bathroom with soft morning light, no people, no text"
+    },
+    {
+      "text": "Şişeyi çocuktan uzaklaştır. Hemen yüz on ikiyi ya da yüz on dördü ara.",
+      "prompt": "A hand placing a phone on a bathroom counter next to a closed white bottle with no label, soft light"
+    },
+    {
+      "text": "Görevli söylemeden hiçbir şey yaptırma. Şişeyi hastaneye götür.",
+      "prompt": "A closed white bottle with no label inside a bag on a kitchen table, calm light"
+    },
+    {
+      "text": "Temizlik ürünlerini kilitli ve yüksek dolapta sakla.",
+      "prompt": "A high kitchen cabinet with a child safety lock, soft daylight, no text"
+    },
+    {
+      "text": "Bunu küçük çocuğu olan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes walking together in a park at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Kusturma, şişeyi uzaklaştır, hemen yardım ara",
+    "kaynak": "Sağlık Bakanlığı ve MedlinePlus"
+  },
+  "caption": "Çoğunluk önce kusturmaya çalıştı. Ama çamaşır suyunda doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://medlineplus.gov/ency/article/002488.htm",
+    "https://www.nationwidechildrens.org/conditions/health-library/first-aid-for-poisonings-in-a-child",
+    "https://hsgm.saglik.gov.tr/media/attachments/2025/07/03/zehirlenme-tani-ve-tedavi-rehberi.pdf"
+  ]
+}

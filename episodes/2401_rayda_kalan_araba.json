@@ -1,0 +1,56 @@
+{
+  "id": "2401",
+  "slug": "rayda_kalan_araba",
+  "title": "Rayda Kalan Araba",
+  "dizi_adi": "Rayda Kalan Araba",
+  "gece": 1,
+  "seed": 92401,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Araban rayların üstünde durdu. Altmış saniyen var.",
+      "prompt": "First-person view from a driver's seat looking through the windshield at railroad tracks crossing a rural road at dusk, dashboard visible"
+    },
+    {
+      "text": "Gece köy yolunda hemzemin geçitten geçerken motor birden stop etti.",
+      "prompt": "Wide shot of a small car stalled on a rural railroad crossing at dusk, seen from the side, no signs"
+    },
+    {
+      "text": "Uzaktan bir tren düdüğü geliyor. Farları yaklaşıyor.",
+      "prompt": "First-person view through a car side window of distant train headlights approaching along the tracks at dusk, misty air"
+    },
+    {
+      "text": "Arkadaşın bağırıyor: marşa bas, çalışır, çekip kurtarırız!",
+      "prompt": "Close view of a hand gripping a car ignition key, dashboard lights glowing, tense mood, no text"
+    },
+    {
+      "text": "Aklından geçiyor: inip koşsam, hangi yöne koşmalıyım?",
+      "prompt": "Close view of a hand on a car door handle, train lights reflected on the window, dramatic light"
+    },
+    {
+      "text": "Düdük gittikçe yükseliyor. Bariyerler iniyor, ışıklar yanıp sönüyor. Karar anı.",
+      "prompt": "Low angle view of railroad tracks with a bright train headlight growing closer at dusk, no text"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Arabayı çalıştırmayı mı denerdin, yoksa inip trene doğru çapraz mı uzaklaşırdın?",
+      "prompt": "Wide shot from above of a car on a railroad crossing with a train light far away on the tracks at dusk"
+    }
+  ],
+  "secim": {
+    "A": "Arabayı çalıştırmayı dene",
+    "B": "İn, trene doğru çapraz uzaklaş"
+  },
+  "caption": "Araban hemzemin geçitte rayların üstünde stop etti, tren geliyor. Marşa basmak mı, inip kaçmak mı? 🚆⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.startribune.com/stuck-or-stalled-on-a-train-track-get-out-and-away-from-your-vehicle-fast/600351893",
+    "https://cincinnati-oh.gov/dote/safety/railroad-crossings"
+  ]
+}

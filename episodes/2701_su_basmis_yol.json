@@ -1,0 +1,57 @@
+{
+  "id": "2701",
+  "slug": "su_basmis_yol",
+  "title": "Su Basmış Yol",
+  "dizi_adi": "Su Basmış Yol",
+  "gece": 1,
+  "seed": 92701,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Önündeki yolu su bastı. Altmış saniyen var.",
+      "prompt": "First-person view from a driver's seat through a rainy windshield at a road covered by brown floodwater, headlights on, night"
+    },
+    {
+      "text": "Sağanak yağmurda eve dönüyordun. Alt geçit suyla dolmuş.",
+      "prompt": "Wide shot of a low road underpass filled with muddy water during heavy rain at night, no signs"
+    },
+    {
+      "text": "Su dizine kadar gibi duruyor. Önündeki araba içinden geçti.",
+      "prompt": "Taillights of a car ahead driving through floodwater at night, seen from behind, spray and rain"
+    },
+    {
+      "text": "Arkadaki korna çalıyor. Geri dönersen yarım saat kaybedeceksin.",
+      "prompt": "First-person view of a rear-view mirror showing headlights in the rain, no text"
+    },
+    {
+      "text": "Arkadaşın diyor ki: yavaş geçersen bir şey olmaz, herkes geçiyor.",
+      "prompt": "Close view of hands gripping a steering wheel in a dark car, rain on the windshield, tense mood"
+    },
+    {
+      "text": "Suyun yüzeyi hafifçe akıyor. Derinliği belli değil.",
+      "prompt": "Close view of brown floodwater flowing over asphalt with ripples, headlight glow, night rain"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Yavaşça içinden mi geçerdin, yoksa geri dönüp başka yol mu bulurdun?",
+      "prompt": "Wide shot from above of a car stopped before a flooded underpass at night in heavy rain"
+    }
+  ],
+  "secim": {
+    "A": "Yavaşça içinden geç",
+    "B": "Geri dön, başka yol bul"
+  },
+  "caption": "Sağanakta alt geçidi su basmış, önündeki araba geçti. Sen geçer miydin, geri mi dönerdin? 🌧️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.weather.gov/safety/flood-during",
+    "https://www.weather.gov/ffc/flood_awareness_tadd",
+    "https://www.noaa.gov/jetstream/thunderstorms/flood"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "2601",
+  "slug": "camasir_suyu",
+  "title": "Çamaşır Suyu",
+  "dizi_adi": "Çamaşır Suyu",
+  "gece": 1,
+  "seed": 92601,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Kardeşin çamaşır suyu içti. Altmış saniyen var.",
+      "prompt": "First-person view of a bathroom floor with an open white plastic cleaning bottle tipped over, no labels, a small child's feet nearby"
+    },
+    {
+      "text": "Salonda ders çalışıyordun. Banyodan bir öksürük sesi geldi. Koşup içeri girdin.",
+      "prompt": "Wide shot of a bright home bathroom doorway seen from the hallway, soft light, no text"
+    },
+    {
+      "text": "Üç yaşındaki kardeşin kapağı açık şişenin yanında oturuyor.",
+      "prompt": "A small child seen from behind sitting on a bathroom floor next to an open white bottle with no label"
+    },
+    {
+      "text": "Ağzı kokuyor, ağlıyor. Ne kadar içtiğini bilmiyorsun.",
+      "prompt": "Close view of a small child's hands holding an empty plastic cup on a tiled floor, no face"
+    },
+    {
+      "text": "Annen bağırıyor: parmağını boğazına sok, kustur, çıkarsın!",
+      "prompt": "Silhouette of an adult rushing through a hallway seen from behind, dramatic light"
+    },
+    {
+      "text": "Telefon elinde, kalbin küt küt atıyor. Bir yandan kusturmak aklına geliyor.",
+      "prompt": "Close view of a hand holding a phone above a tiled bathroom floor, no screen text, tense mood"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Kusturmadan hemen yardım mı arardın, yoksa önce kusturmaya mı çalışırdın?",
+      "prompt": "Wide shot from above of a bathroom with a small child sitting on the floor and an adult kneeling beside, seen from behind"
+    }
+  ],
+  "secim": {
+    "A": "Kusturma, hemen yardım ara",
+    "B": "Önce kusturmaya çalış"
+  },
+  "caption": "Üç yaşındaki kardeşin çamaşır suyu içti, annen 'kustur!' diye bağırıyor. Sen ne yapardın? 🧴⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://medlineplus.gov/ency/article/002488.htm",
+    "https://www.nationwidechildrens.org/conditions/health-library/first-aid-for-poisonings-in-a-child",
+    "https://hsgm.saglik.gov.tr/media/attachments/2025/07/03/zehirlenme-tani-ve-tedavi-rehberi.pdf"
+  ]
+}

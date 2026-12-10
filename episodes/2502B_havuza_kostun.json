@@ -1,0 +1,68 @@
+{
+  "id": "2502B",
+  "slug": "havuza_kostun",
+  "title": "Havuza Koştun",
+  "dizi_adi": "Elbisen Alev Aldı",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92522,
+  "scenes": [
+    {
+      "text": "Koşup havuza atlamayı seçtin.",
+      "prompt": "A figure seen from behind running across a dark backyard toward a pool, firelight glow"
+    },
+    {
+      "text": "Koştukça rüzgâr alevi besledi, alev omzuna kadar büyüdü.",
+      "prompt": "Close view of a sweater sleeve with flames flaring in the wind, dark background, no skin"
+    },
+    {
+      "text": "Neyse ki komşun koşup kalın bir battaniyeyle alevi boğdu.",
+      "prompt": "A thick blanket being wrapped around a figure seen from behind in a backyard at night"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte koşmak alevi körükler.",
+      "prompt": "An empty dark backyard with a distant calm pool and a still blanket on the grass, quiet mood"
+    },
+    {
+      "text": "İtfaiye uzmanları aynı şeyi söylüyor: koşma, kollarını sallama.",
+      "prompt": "A calm backyard at dusk with soft garden lights, no people, no signs"
+    },
+    {
+      "text": "Dur. Yere yat. Yüzünü ellerinle kapat.",
+      "prompt": "Close view of two hands covering a head of hair on green grass, soft light, no face"
+    },
+    {
+      "text": "Alev sönene kadar ileri geri yuvarlan. Battaniye varsa onunla boğ.",
+      "prompt": "A folded thick blanket lying on green grass in soft evening light"
+    },
+    {
+      "text": "Sonra yanığı en az on dakika akan soğuk suyla soğut. Buz ya da diş macunu sürme.",
+      "prompt": "Cool water running from a garden tap at dusk, calm mood"
+    },
+    {
+      "text": "Yere yatamayan biri yanıyorsa, onu kalın bir battaniyeye sar ve alevi boğ.",
+      "prompt": "Two hands holding open a thick wool blanket in a backyard at dusk, soft light, no face"
+    },
+    {
+      "text": "Bunu çocuğu olan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes sitting around a small garden table at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Dur, yere yat, yüzünü kapat ve yuvarlan",
+    "kaynak": "ABD İtfaiye İdaresi ve San Jose İtfaiyesi"
+  },
+  "caption": "Çoğunluk havuza koştu. Ama elbisen yanarken koşmak doğru mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html",
+    "https://www.sanjoseca.gov/your-government/departments-offices/fire-department/public-education/fire-prevention/stop-drop-roll"
+  ]
+}

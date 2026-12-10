@@ -1,0 +1,65 @@
+{
+  "id": "2602A",
+  "slug": "hemen_aradin",
+  "title": "Hemen Aradın",
+  "dizi_adi": "Çamaşır Suyu",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92621,
+  "scenes": [
+    {
+      "text": "Kusturmadan hemen yardım aramayı seçtin. Doğru seçim.",
+      "prompt": "A figure seen from behind kneeling beside a small child in a bathroom, phone to ear, soft light"
+    },
+    {
+      "text": "Şişeyi kardeşinden uzaklaştırdın, yüz on ikiyi aradın.",
+      "prompt": "A hand moving a white plastic bottle with no label onto a high shelf, bathroom light"
+    },
+    {
+      "text": "Telefondaki görevli ne yapacağını adım adım söyledi.",
+      "prompt": "A phone on speaker resting on a bathroom sink with a soft glow, no screen text"
+    },
+    {
+      "text": "Şişeyi de alıp hastaneye gittiniz. Kardeşin kontrol altında.",
+      "prompt": "A figure carrying a small child wrapped in a blanket toward a car at night, seen from behind"
+    },
+    {
+      "text": "Sağlık Bakanlığı ve Amerikan Ulusal Tıp Kütüphanesi aynı şeyi söylüyor: kusturma.",
+      "prompt": "A calm, clean bathroom with soft morning light, no people, no text"
+    },
+    {
+      "text": "Şişeyi çocuktan uzaklaştır. Hemen yüz on ikiyi ya da yüz on dördü ara.",
+      "prompt": "A hand placing a phone on a bathroom counter next to a closed white bottle with no label, soft light"
+    },
+    {
+      "text": "Görevli söylemeden hiçbir şey yaptırma. Şişeyi hastaneye götür.",
+      "prompt": "A closed white bottle with no label inside a bag on a kitchen table, calm light"
+    },
+    {
+      "text": "Temizlik ürünlerini kilitli ve yüksek dolapta sakla.",
+      "prompt": "A high kitchen cabinet with a child safety lock, soft daylight, no text"
+    },
+    {
+      "text": "Bunu küçük çocuğu olan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A family's silhouettes walking together in a park at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Kusturma, şişeyi uzaklaştır, hemen yardım ara",
+    "kaynak": "Sağlık Bakanlığı ve MedlinePlus"
+  },
+  "caption": "Çoğunluk kusturmadan hemen yardım aradı ve haklıydı. Peki kusturmak neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://medlineplus.gov/ency/article/002488.htm",
+    "https://www.nationwidechildrens.org/conditions/health-library/first-aid-for-poisonings-in-a-child",
+    "https://hsgm.saglik.gov.tr/media/attachments/2025/07/03/zehirlenme-tani-ve-tedavi-rehberi.pdf"
+  ]
+}

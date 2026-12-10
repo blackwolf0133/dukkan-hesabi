@@ -1,0 +1,56 @@
+{
+  "id": "2501",
+  "slug": "elbisen_alev_aldi",
+  "title": "Elbisen Alev Aldı",
+  "dizi_adi": "Elbisen Alev Aldı",
+  "gece": 1,
+  "seed": 92501,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Kazağın alev aldı. Altmış saniyen var.",
+      "prompt": "First-person view looking down at the sleeve of a wool sweater with small orange flames at the edge, backyard at night"
+    },
+    {
+      "text": "Bahçede mangal yakıyordun. Bir kıvılcım kazağına sıçradı.",
+      "prompt": "Wide shot of a backyard barbecue grill at night with sparks flying, a figure seen from behind"
+    },
+    {
+      "text": "Alev kolundan yukarı, omzuna doğru tırmanıyor. Sıcaklığı yüzünde hissediyorsun.",
+      "prompt": "Close view of a sweater sleeve with orange flames, dark background, no skin visible"
+    },
+    {
+      "text": "Biri bağırıyor: koş, havuza atla! Hortum orada!",
+      "prompt": "A garden hose and a small pool at the far end of a dark backyard, seen from a distance"
+    },
+    {
+      "text": "Havuz yirmi metre ileride. Koşsan yetişir misin?",
+      "prompt": "First-person view across a dark backyard toward a distant pool glowing under a garden light"
+    },
+    {
+      "text": "Bir yanın hemen koşmak istiyor. Bir yanın olduğun yerde yere yatmak. Her saniye önemli.",
+      "prompt": "Low angle view of grass in a backyard at night with orange firelight glow, tense mood"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Durup yere yatıp yuvarlanır mıydın, yoksa havuza mı koşardın?",
+      "prompt": "Wide shot from above of a backyard at night with a grill, grass and a distant pool, firelight glow"
+    }
+  ],
+  "secim": {
+    "A": "Dur, yere yat, yuvarlan",
+    "B": "Koşup havuza atla"
+  },
+  "caption": "Mangalda kazağın alev aldı, havuz yirmi metre ötede. Koşmak mı, yere yatmak mı? 🔥⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/gallery/pictographs/stop-drop-roll.html",
+    "https://www.sanjoseca.gov/your-government/departments-offices/fire-department/public-education/fire-prevention/stop-drop-roll"
+  ]
+}

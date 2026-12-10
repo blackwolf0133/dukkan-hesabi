@@ -1,0 +1,68 @@
+{
+  "id": "2402A",
+  "slug": "calistirmayi_denedin",
+  "title": "Çalıştırmayı Denedin",
+  "dizi_adi": "Rayda Kalan Araba",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92421,
+  "scenes": [
+    {
+      "text": "Arabayı çalıştırmayı denemeyi seçtin.",
+      "prompt": "Close view of a hand turning a car ignition key, dashboard lights flickering, dusk light, no text"
+    },
+    {
+      "text": "Marşa bastın, bir daha bastın. Motor tutmadı.",
+      "prompt": "Close view of a dashboard with warning lights glowing, tense mood, no text"
+    },
+    {
+      "text": "Son anda kapıyı açıp raylardan uzaklaştın.",
+      "prompt": "A figure seen from behind running away from a railroad crossing at dusk, train light in the distance"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte o saniyeler en tehlikeli kayıp.",
+      "prompt": "A small car on an empty railroad crossing at night under a single streetlight, quiet tense mood, no signs"
+    },
+    {
+      "text": "Demiryolu güvenlik uzmanları aynı şeyi söylüyor: arabayla uğraşma, hemen in.",
+      "prompt": "A calm rural railroad crossing at sunset with empty tracks, no people, no signs"
+    },
+    {
+      "text": "Trenin geldiği yöne doğru, raylardan çapraz uzaklaş.",
+      "prompt": "Top-down view of a path leading diagonally away from railroad tracks into a field, soft light"
+    },
+    {
+      "text": "Çarpışmada araba parçaları trenin gittiği yöne savrulur. O yöne kaçma.",
+      "prompt": "Wide view of empty railroad tracks stretching into the distance at dusk, quiet mood, no train"
+    },
+    {
+      "text": "Uzaklaşınca yüz on ikiyi ara, yerini söyle.",
+      "prompt": "A hand holding a phone beside a quiet field at dusk, no screen text"
+    },
+    {
+      "text": "Hızlı giden bir trenin durması bir buçuk kilometreyi bulabilir. Tren seni görse de duramaz.",
+      "prompt": "A long freight train seen from far away crossing a plain at dusk, motion blur, no text"
+    },
+    {
+      "text": "Bunu ehliyeti yeni olan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on a peaceful country road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Hemen in, trene doğru çapraz uzaklaş",
+    "kaynak": "Operation Lifesaver (demiryolu güvenliği)"
+  },
+  "caption": "Çoğunluk arabayı çalıştırmayı denedi. Ama tren gelirken doğru hamle bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.startribune.com/stuck-or-stalled-on-a-train-track-get-out-and-away-from-your-vehicle-fast/600351893",
+    "https://cincinnati-oh.gov/dote/safety/railroad-crossings"
+  ]
+}
