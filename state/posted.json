@@ -369,6 +369,15 @@
       "media_id": "18659282686037898",
       "permalink": "https://www.instagram.com/reel/DgvNeGbOF18/",
       "story_id": "18252959242312674"
+    },
+    {
+      "id": "1902A",
+      "title": "Yan Çevirdin",
+      "date": "2026-12-10",
+      "slot": "11:50",
+      "media_id": "18105441494449479",
+      "permalink": "https://www.instagram.com/reel/Dgwzg3Mu65h/",
+      "story_id": "17886686253534443"
     }
   ],
   "atlanan": [
@@ -389,6 +398,7 @@
     "1502A",
     "1602B",
     "1702B",
-    "1802B"
+    "1802B",
+    "1902B"
   ]
 }
