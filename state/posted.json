@@ -387,6 +387,15 @@
       "media_id": "17920197666552521",
       "permalink": "https://www.instagram.com/reel/DgxygC8t_ch/",
       "story_id": "18136318087773386"
+    },
+    {
+      "id": "2002A",
+      "title": "Kıyıya Yüzdün",
+      "date": "2026-12-11",
+      "slot": "11:50",
+      "media_id": "18065683595542120",
+      "permalink": "https://www.instagram.com/reel/DgzYr7aSo7Y/",
+      "story_id": "18092934101282466"
     }
   ],
   "atlanan": [
@@ -408,6 +417,7 @@
     "1602B",
     "1702B",
     "1802B",
-    "1902B"
+    "1902B",
+    "2002B"
   ]
 }
