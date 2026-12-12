@@ -405,6 +405,15 @@
       "media_id": "18209624140384908",
       "permalink": "https://www.instagram.com/reel/Dg0XXORJ0z9/",
       "story_id": "17918029857589841"
+    },
+    {
+      "id": "2102A",
+      "title": "Suya Tuttun",
+      "date": "2026-12-12",
+      "slot": "11:50",
+      "media_id": "18202401145347011",
+      "permalink": "https://www.instagram.com/reel/Dg19MA9heXb/",
+      "story_id": "18085996985740571"
     }
   ],
   "atlanan": [
@@ -427,6 +436,7 @@
     "1702B",
     "1802B",
     "1902B",
-    "2002B"
+    "2002B",
+    "2102B"
   ]
 }
