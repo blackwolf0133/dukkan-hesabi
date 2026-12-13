@@ -423,6 +423,15 @@
       "media_id": "18089963042322610",
       "permalink": "https://www.instagram.com/reel/Dg28IiUCHVS/",
       "story_id": "17919177153471499"
+    },
+    {
+      "id": "2202A",
+      "title": "Çantanı Aldın",
+      "date": "2026-12-13",
+      "slot": "11:50",
+      "media_id": "18083148191392826",
+      "permalink": "https://www.instagram.com/reel/Dg4grzwhtie/",
+      "story_id": "18080284499771901"
     }
   ],
   "atlanan": [
@@ -446,6 +455,7 @@
     "1802B",
     "1902B",
     "2002B",
-    "2102B"
+    "2102B",
+    "2202B"
   ]
 }
