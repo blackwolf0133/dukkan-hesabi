@@ -1,0 +1,64 @@
+{
+  "id": "3002A",
+  "slug": "bezle_sildin",
+  "title": "Bezle Sildin",
+  "dizi_adi": "Gözüne Sıçradı",
+  "gece": 2,
+  "dal": "A",
+  "seed": 93021,
+  "scenes": [
+    {
+      "text": "Gözünü kapatıp bezle silmeyi seçtin.",
+      "prompt": "A hand pressing a folded towel against the side of a face, face not visible, bathroom light"
+    },
+    {
+      "text": "Yanma geçmedi. Kimyasal göz kapağının altında kaldı.",
+      "prompt": "Blurred watery first-person view of a bathroom mirror reflecting only light, no face"
+    },
+    {
+      "text": "Sonunda koşup gözünü musluğun altına tuttun.",
+      "prompt": "Close view of cupped hands under running tap water in a sink, splashing"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte beklediğin her saniye gözü daha çok yakar.",
+      "prompt": "A bathroom sink with water running in calm light, no people"
+    },
+    {
+      "text": "Mayo Kliniği ne diyor? Gözünü hemen ılık, temiz suyla yıka.",
+      "prompt": "Clear lukewarm water flowing from a tap in soft morning light, no people"
+    },
+    {
+      "text": "Göz kapağını açık tut, en az yirmi dakika boyunca yıkamaya devam et.",
+      "prompt": "Close view of a stream of water falling into a white sink, slow motion feel"
+    },
+    {
+      "text": "Gözünü ovma, kapatıp bekleme. Sudan başka hiçbir şey damlatma.",
+      "prompt": "A folded towel set aside on a bathroom counter, calm light, no labels"
+    },
+    {
+      "text": "Yıkadıktan sonra hemen yüz on ikiyi ara ya da acile git.",
+      "prompt": "An ambulance parked in front of a clinic at dawn seen from afar, no text"
+    },
+    {
+      "text": "Bunu evde temizlik yapan birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "A bright clean bathroom with sunlight through a window, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Gözünü en az yirmi dakika suyla yıka",
+    "kaynak": "Mayo Kliniği"
+  },
+  "caption": "Çoğunluk gözünü kapatıp sildi. Ama doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-eye-emergency/basics/art-20056647",
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/eye-injuries-chemical-burns"
+  ]
+}

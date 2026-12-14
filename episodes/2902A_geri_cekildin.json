@@ -1,0 +1,64 @@
+{
+  "id": "2902A",
+  "slug": "geri_cekildin",
+  "title": "Geri Çekildin",
+  "dizi_adi": "Yaylada Ayı",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92921,
+  "scenes": [
+    {
+      "text": "Konuşarak yavaşça geri çekilmeyi seçtin. Doğru seçim.",
+      "prompt": "Silhouette of a hiker seen from behind with raised open hands, slowly stepping back on a misty trail"
+    },
+    {
+      "text": "Sakin bir sesle konuştun, yan yan geri adım attın.",
+      "prompt": "Feet in hiking boots stepping sideways slowly on a forest path, close view"
+    },
+    {
+      "text": "Ayı insan olduğunu anladı, seni bir süre izledi.",
+      "prompt": "A brown bear watching calmly from a distance in a misty pine forest"
+    },
+    {
+      "text": "Sonra arkasını dönüp ormana yürüdü.",
+      "prompt": "A brown bear walking away into a misty pine forest, seen from behind"
+    },
+    {
+      "text": "Amerikan Milli Parklar Servisi ne diyor? Ayıdan kaçma, ağaca da tırmanma.",
+      "prompt": "A misty mountain plateau with pine trees at sunrise, no people, no animals"
+    },
+    {
+      "text": "Koşarsan ayı seni kovalayabilir. Ayılar ağaca da tırmanır.",
+      "prompt": "A pine tree trunk with old claw marks in the bark, soft forest light"
+    },
+    {
+      "text": "Sakin bir sesle konuş ki insan olduğunu anlasın. Yavaşça, yan yan uzaklaş.",
+      "prompt": "Silhouette of a hiker seen from behind walking slowly sideways on a trail, raised hands"
+    },
+    {
+      "text": "Çantanı bırakma, çığlık atma. Ayı takip ederse dur ve yerinde kal.",
+      "prompt": "A hiking backpack on a person's back seen from behind, misty trail, calm light"
+    },
+    {
+      "text": "Bunu yaylaya, kampa giden birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "Hikers seen from behind walking on a sunny mountain plateau, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Koşma, sakin konuşarak yavaşça geri çekil",
+    "kaynak": "ABD Milli Parklar Servisi (NPS)"
+  },
+  "caption": "Çoğunluk sakin konuşarak geri çekildi ve haklıydı. Peki ağaç neden işe yaramaz? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nps.gov/subjects/bears/safety.htm",
+    "https://www.nps.gov/dena/planyourvisit/bear-safety.htm"
+  ]
+}

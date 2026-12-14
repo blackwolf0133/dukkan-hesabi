@@ -1,0 +1,64 @@
+{
+  "id": "2802A",
+  "slug": "kaputu_actin",
+  "title": "Kaputu Açtın",
+  "dizi_adi": "Kaputtan Duman",
+  "gece": 2,
+  "dal": "A",
+  "seed": 92821,
+  "scenes": [
+    {
+      "text": "Kaputu açıp tüple söndürmeyi seçtin.",
+      "prompt": "Hands in gloves reaching toward the edge of a smoking car hood on a roadside, seen from behind"
+    },
+    {
+      "text": "Kaput açılır açılmaz içeri hava doldu, alevler bir anda büyüdü.",
+      "prompt": "A car with its hood half open and a sudden burst of orange flames from the engine, dusk, nobody near"
+    },
+    {
+      "text": "Geri sıçradın. Neyse ki alev sana ulaşmadı.",
+      "prompt": "Silhouette of a person stepping back far from a burning car on a highway shoulder, dusk"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte kaputu açmak yangını büyütür.",
+      "prompt": "A burning car far away on a road shoulder at dusk, fire truck lights approaching, no people"
+    },
+    {
+      "text": "Amerikan İtfaiye İdaresi açık söylüyor: yangın varsa kaputu da bagajı da açma.",
+      "prompt": "A closed car hood in soft daylight with thin smoke, calm mood, no text"
+    },
+    {
+      "text": "Kaputu açmak alevlere hava verir, yangın büyür.",
+      "prompt": "Close view of the gap of a car hood with a faint orange glow, soft light"
+    },
+    {
+      "text": "Kenara çek, motoru kapat, herkesi indir. Eşyalar için asla geri dönme.",
+      "prompt": "A family's silhouettes standing behind a guardrail far from a parked car, morning light"
+    },
+    {
+      "text": "Yolun dışında, arabadan en az otuz metre uzaklaş ve yüz on ikiyi ara.",
+      "prompt": "A quiet roadside with a guardrail and green grass in morning light, no people, no signs"
+    },
+    {
+      "text": "Bunu her gün araba kullanan birine gönder. O kırk beş saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on an open road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Kaputu açma, uzaklaş ve yüz on ikiyi ara",
+    "kaynak": "ABD İtfaiye İdaresi (FEMA USFA)"
+  },
+  "caption": "Çoğunluk kaputu açıp söndürmeyi seçti. Ama doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/prevention/vehicle-fires/",
+    "https://tdi.texas.gov/tips/car-fire-safety.html"
+  ]
+}

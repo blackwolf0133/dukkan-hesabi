@@ -1,0 +1,65 @@
+{
+  "id": "3102B",
+  "slug": "disari_kostun",
+  "title": "Dışarı Koştun",
+  "dizi_adi": "Arabaya Düşen Tel",
+  "gece": 2,
+  "dal": "B",
+  "seed": 93122,
+  "scenes": [
+    {
+      "text": "Kapıyı açıp dışarı koşmayı seçtin.",
+      "prompt": "A car door swinging open in the rain at dusk, a fallen power line on the hood, seen from outside"
+    },
+    {
+      "text": "Ayakların ıslak asfalta bastı, çimenlere doğru koştun.",
+      "prompt": "Feet in sneakers running on wet asphalt toward grass, close view, rain"
+    },
+    {
+      "text": "Neyse ki tel o an akımsızdı. Kimseye bir şey olmadı.",
+      "prompt": "A fallen power line lying dark and still across a wet road, no sparks, night"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte arabadan inmek en tehlikeli yol.",
+      "prompt": "Wide quiet shot of a rainy road at night with a car under a fallen line, no people"
+    },
+    {
+      "text": "Elektrik güvenliği uzmanları aynı şeyi söylüyor: arabadan inme.",
+      "prompt": "A calm road after a storm at sunrise with repaired power lines, no people, no signs"
+    },
+    {
+      "text": "İçeride güvendesin. Dışarı adım atarsan akım yerden sana geçebilir.",
+      "prompt": "Close view of wet asphalt with puddles reflecting grey sky, no people"
+    },
+    {
+      "text": "Yüz on ikiyi ara, kimseyi arabaya yaklaştırma. En az on metre uzak dursunlar.",
+      "prompt": "Silhouettes of people standing far back behind a car on a roadside, morning light"
+    },
+    {
+      "text": "Sadece araba yanarsa: arabaya dokunmadan, ayaklar bitişik atla ve küçük adımlarla uzaklaş.",
+      "prompt": "Two feet together in sneakers taking a tiny shuffling step on a road, close view, soft light"
+    },
+    {
+      "text": "Bunu her gün araba kullanan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on a dry country road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Arabada kal, yüz on ikiyi ara",
+    "kaynak": "Elektrik kurumları (PG&E, ESA)"
+  },
+  "caption": "Çoğunluk kapıyı açıp dışarı koştu. Ama doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.pge.com/en/newsroom/safety-action-center/safety-resources/here-is-what-to-do-if-a-powerline-falls-on-your-car.html",
+    "https://esasafe.com/safety/powerline-safety/vehicles/",
+    "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "id": "2802B",
+  "slug": "uzaklastin",
+  "title": "Uzaklaştın",
+  "dizi_adi": "Kaputtan Duman",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92822,
+  "scenes": [
+    {
+      "text": "Kaputa dokunmadan uzaklaşmayı seçtin. Doğru seçim.",
+      "prompt": "Silhouettes of two people walking away from a smoking car along a guardrail, seen from behind"
+    },
+    {
+      "text": "Herkesi arabadan indirdin, telefon için bile geri dönmedin.",
+      "prompt": "A car door left open on a highway shoulder, smoke rising, nobody inside"
+    },
+    {
+      "text": "Arabadan otuz metre uzakta yüz on ikiyi aradın.",
+      "prompt": "Silhouette of a person far from the road holding a phone to the ear, smoke in the background, dusk"
+    },
+    {
+      "text": "İtfaiye geldiğinde kimse yaralı değildi.",
+      "prompt": "A fire truck with flashing lights next to a smoking car on a highway shoulder, dusk, no text"
+    },
+    {
+      "text": "Amerikan İtfaiye İdaresi açık söylüyor: yangın varsa kaputu da bagajı da açma.",
+      "prompt": "A closed car hood in soft daylight with thin smoke, calm mood, no text"
+    },
+    {
+      "text": "Kaputu açmak alevlere hava verir, yangın büyür.",
+      "prompt": "Close view of the gap of a car hood with a faint orange glow, soft light"
+    },
+    {
+      "text": "Kenara çek, motoru kapat, herkesi indir. Eşyalar için asla geri dönme.",
+      "prompt": "A family's silhouettes standing behind a guardrail far from a parked car, morning light"
+    },
+    {
+      "text": "Yolun dışında, arabadan en az otuz metre uzaklaş ve yüz on ikiyi ara.",
+      "prompt": "A quiet roadside with a guardrail and green grass in morning light, no people, no signs"
+    },
+    {
+      "text": "Bunu her gün araba kullanan birine gönder. O kırk beş saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on an open road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Kaputu açma, uzaklaş ve yüz on ikiyi ara",
+    "kaynak": "ABD İtfaiye İdaresi (FEMA USFA)"
+  },
+  "caption": "Çoğunluk kaputa dokunmadan uzaklaştı ve haklıydı. Peki kaputu açmak neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/prevention/vehicle-fires/",
+    "https://tdi.texas.gov/tips/car-fire-safety.html"
+  ]
+}

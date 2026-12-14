@@ -1,0 +1,65 @@
+{
+  "id": "3102A",
+  "slug": "arabada_kaldin",
+  "title": "Arabada Kaldın",
+  "dizi_adi": "Arabaya Düşen Tel",
+  "gece": 2,
+  "dal": "A",
+  "seed": 93121,
+  "scenes": [
+    {
+      "text": "Arabada kalıp yüz on ikiyi aramayı seçtin. Doğru seçim.",
+      "prompt": "Close view of a hand holding a phone inside a dark car, rain on the windows, no screen text"
+    },
+    {
+      "text": "Kornaya basıp dışarıdakileri uzak tuttun.",
+      "prompt": "A hand pressing the center of a steering wheel, night rain outside the windshield"
+    },
+    {
+      "text": "Elektrik ekipleri gelip akımı kesti.",
+      "prompt": "Utility workers seen from behind in raincoats near a fallen pole with a truck's lights, night, no text"
+    },
+    {
+      "text": "Ancak onlar 'tamam' deyince arabadan indin.",
+      "prompt": "A car door opening onto a wet road at night with work lights glowing, seen from behind"
+    },
+    {
+      "text": "Elektrik güvenliği uzmanları aynı şeyi söylüyor: arabadan inme.",
+      "prompt": "A calm road after a storm at sunrise with repaired power lines, no people, no signs"
+    },
+    {
+      "text": "İçeride güvendesin. Dışarı adım atarsan akım yerden sana geçebilir.",
+      "prompt": "Close view of wet asphalt with puddles reflecting grey sky, no people"
+    },
+    {
+      "text": "Yüz on ikiyi ara, kimseyi arabaya yaklaştırma. En az on metre uzak dursunlar.",
+      "prompt": "Silhouettes of people standing far back behind a car on a roadside, morning light"
+    },
+    {
+      "text": "Sadece araba yanarsa: arabaya dokunmadan, ayaklar bitişik atla ve küçük adımlarla uzaklaş.",
+      "prompt": "Two feet together in sneakers taking a tiny shuffling step on a road, close view, soft light"
+    },
+    {
+      "text": "Bunu her gün araba kullanan birine gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving on a dry country road at sunset seen from behind, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Arabada kal, yüz on ikiyi ara",
+    "kaynak": "Elektrik kurumları (PG&E, ESA)"
+  },
+  "caption": "Çoğunluk arabada kalıp yüz on ikiyi aradı ve haklıydı. Peki inmek neden tehlikeli? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.pge.com/en/newsroom/safety-action-center/safety-resources/here-is-what-to-do-if-a-powerline-falls-on-your-car.html",
+    "https://esasafe.com/safety/powerline-safety/vehicles/",
+    "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html"
+  ]
+}

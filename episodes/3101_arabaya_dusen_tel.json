@@ -1,0 +1,57 @@
+{
+  "id": "3101",
+  "slug": "arabaya_dusen_tel",
+  "title": "Arabaya Düşen Tel",
+  "dizi_adi": "Arabaya Düşen Tel",
+  "gece": 1,
+  "seed": 93101,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Arabanın üstüne elektrik teli düştü. Altmış saniyen var.",
+      "prompt": "First-person view through a windshield of a sagging power line lying across the hood of the car, stormy evening"
+    },
+    {
+      "text": "Fırtınada yavaşça eve dönüyordun. Önündeki direk devrildi.",
+      "prompt": "A leaning utility pole in a storm at dusk, rain and wind, seen through a windshield"
+    },
+    {
+      "text": "Tel kaputun üstünde, yer yer kıvılcım çıkarıyor.",
+      "prompt": "Close view of small sparks where a fallen power cable touches wet asphalt next to a car tire, night rain"
+    },
+    {
+      "text": "Motor durdu. Arabanın içi sessiz, dışarıda yağmur şiddetleniyor.",
+      "prompt": "Close view of a dark dashboard and hands resting on a steering wheel, rain on the windshield"
+    },
+    {
+      "text": "Kapı hemen yanında. İki adım atsan çimenlere varırsın.",
+      "prompt": "First-person view of a car door handle from inside, wet grass visible through the side window"
+    },
+    {
+      "text": "Dışarıdan biri bağırıyor: hemen in, araba elektrik çekiyor!",
+      "prompt": "Silhouette of a person in the rain far away waving their arms, seen through a wet side window"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Arabada kalıp yüz on ikiyi mi arardın, yoksa kapıyı açıp dışarı mı koşardın?",
+      "prompt": "Wide shot of a car under a fallen power line on a rainy road at dusk, sparks on the asphalt, no people"
+    }
+  ],
+  "secim": {
+    "A": "Arabada kal, yüz on ikiyi ara",
+    "B": "Kapıyı aç, dışarı koş"
+  },
+  "caption": "Fırtınada elektrik teli arabanın üstüne düştü, dışarıdan biri 'in!' diye bağırıyor. Kalır mıydın, koşar mıydın? ⚡⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.pge.com/en/newsroom/safety-action-center/safety-resources/here-is-what-to-do-if-a-powerline-falls-on-your-car.html",
+    "https://esasafe.com/safety/powerline-safety/vehicles/",
+    "https://www.cdc.gov/natural-disasters/response/what-to-do-protect-yourself-from-electrical-hazards.html"
+  ]
+}

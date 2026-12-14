@@ -1,0 +1,56 @@
+{
+  "id": "2901",
+  "slug": "yaylada_ayi",
+  "title": "Yaylada Ayı",
+  "dizi_adi": "Yaylada Ayı",
+  "gece": 1,
+  "seed": 92901,
+  "sure_sn": 30,
+  "kanca_yazi": "Otuz saniyen var.",
+  "scenes": [
+    {
+      "text": "Karşında bir ayı var. Otuz saniyen var.",
+      "prompt": "First-person view on a forest trail looking at a large brown bear standing among pine trees about twenty meters away"
+    },
+    {
+      "text": "Karadeniz'de bir yayla yolunda tek başına yürüyordun. Telefonun çekmiyor.",
+      "prompt": "Misty green mountain plateau path with pine trees, seen from behind a hiker's shoulder, no signs"
+    },
+    {
+      "text": "Ayı başını kaldırdı, havayı kokluyor. Arandaki mesafe yirmi metre kadar.",
+      "prompt": "Close view of a brown bear raising its head and sniffing the air in a misty forest"
+    },
+    {
+      "text": "Seni gördü. Henüz yerinden kıpırdamıyor.",
+      "prompt": "A brown bear standing still on a forest trail, looking toward the camera, misty light"
+    },
+    {
+      "text": "Hemen yanında dalları alçak, kalın bir ağaç var. Filmlerde herkes böyle kaçıyor.",
+      "prompt": "First-person view of a thick pine tree with low branches next to the trail"
+    },
+    {
+      "text": "Arkanda geldiğin patika uzanıyor.",
+      "prompt": "First-person view looking back down an empty forest trail in mist"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Sakin konuşarak yavaşça geri mi çekilirdin, yoksa hemen ağaca mı tırmanırdın?",
+      "prompt": "Wide shot of a lone hiker seen from behind facing a distant brown bear on a misty plateau trail"
+    }
+  ],
+  "secim": {
+    "A": "Konuşarak yavaşça geri çekil",
+    "B": "Hemen ağaca tırman"
+  },
+  "caption": "Yayla yolunda bir boz ayı seni gördü, yanında kalın bir ağaç var. Geri mi çekilirdin, ağaca mı tırmanırdın? 🐻⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nps.gov/subjects/bears/safety.htm",
+    "https://www.nps.gov/dena/planyourvisit/bear-safety.htm"
+  ]
+}

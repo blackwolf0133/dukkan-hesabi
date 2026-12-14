@@ -1,0 +1,64 @@
+{
+  "id": "3002B",
+  "slug": "suyla_yikadin",
+  "title": "Suyla Yıkadın",
+  "dizi_adi": "Gözüne Sıçradı",
+  "gece": 2,
+  "dal": "B",
+  "seed": 93022,
+  "scenes": [
+    {
+      "text": "Gözünü uzun süre suyla yıkamayı seçtin. Doğru seçim.",
+      "prompt": "Close view of cupped hands under running lukewarm tap water, bathroom light"
+    },
+    {
+      "text": "Parmaklarınla göz kapağını açık tuttun, su akmaya devam etti.",
+      "prompt": "Side view of water pouring over the edge of a sink, a hand resting on the rim, face not visible"
+    },
+    {
+      "text": "Yirmi dakika boyunca musluktan ayrılmadın.",
+      "prompt": "Close view of a bathroom wall clock without numbers next to a running tap"
+    },
+    {
+      "text": "Sonra doktora gittin. Gözün kurtuldu.",
+      "prompt": "A calm clinic hallway with soft light, no people, no text"
+    },
+    {
+      "text": "Mayo Kliniği ne diyor? Gözünü hemen ılık, temiz suyla yıka.",
+      "prompt": "Clear lukewarm water flowing from a tap in soft morning light, no people"
+    },
+    {
+      "text": "Göz kapağını açık tut, en az yirmi dakika boyunca yıkamaya devam et.",
+      "prompt": "Close view of a stream of water falling into a white sink, slow motion feel"
+    },
+    {
+      "text": "Gözünü ovma, kapatıp bekleme. Sudan başka hiçbir şey damlatma.",
+      "prompt": "A folded towel set aside on a bathroom counter, calm light, no labels"
+    },
+    {
+      "text": "Yıkadıktan sonra hemen yüz on ikiyi ara ya da acile git.",
+      "prompt": "An ambulance parked in front of a clinic at dawn seen from afar, no text"
+    },
+    {
+      "text": "Bunu evde temizlik yapan birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "A bright clean bathroom with sunlight through a window, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Gözünü en az yirmi dakika suyla yıka",
+    "kaynak": "Mayo Kliniği"
+  },
+  "caption": "Çoğunluk suyla yıkadı ve haklıydı. Peki ne kadar yıkamak gerekiyor? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-eye-emergency/basics/art-20056647",
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/eye-injuries-chemical-burns"
+  ]
+}

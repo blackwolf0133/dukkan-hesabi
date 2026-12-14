@@ -1,0 +1,56 @@
+{
+  "id": "3001",
+  "slug": "gozune_sicradi",
+  "title": "Gözüne Sıçradı",
+  "dizi_adi": "Gözüne Sıçradı",
+  "gece": 1,
+  "seed": 93001,
+  "sure_sn": 30,
+  "kanca_yazi": "Otuz saniyen var.",
+  "scenes": [
+    {
+      "text": "Gözüne kimyasal sıçradı. Otuz saniyen var.",
+      "prompt": "First-person view of a spray bottle in a gloved hand, a mist of droplets in the air, bright bathroom"
+    },
+    {
+      "text": "Banyoda kireç çözücüyle fayans siliyordun, gözlük takmamıştın.",
+      "prompt": "Close view of gloved hands scrubbing white bathroom tiles with a sponge, no labels"
+    },
+    {
+      "text": "Sprey sıçradı, sağ gözün yanmaya başladı. Yanma gittikçe artıyor.",
+      "prompt": "Blurred first-person view of a bathroom with one side out of focus and watery, bright light"
+    },
+    {
+      "text": "Göz yaşın akıyor, gözünü açamıyorsun.",
+      "prompt": "Close view of a hand covering one eye, seen from the side, face not visible, soft bathroom light"
+    },
+    {
+      "text": "Lavabo hemen yanında. Ama gözüne su değdiğinde daha çok yanacağından korkuyorsun.",
+      "prompt": "Close view of a bathroom sink with clear water running from the tap"
+    },
+    {
+      "text": "Annen diyor ki: gözünü sıkıca kapat, bezle sil, geçer.",
+      "prompt": "A folded clean towel held out by a hand, bathroom background, soft light"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Gözünü kapatıp bezle mi silerdin, yoksa uzun süre suyla mı yıkardın?",
+      "prompt": "Wide shot of a bright bathroom with a running tap and a towel on the counter, no people, no labels"
+    }
+  ],
+  "secim": {
+    "A": "Gözünü kapat, bezle sil",
+    "B": "Gözünü uzun süre suyla yıka"
+  },
+  "caption": "Kireç çözücü gözüne sıçradı, göz yanıyor. Kapatıp silmek mi, suyla yıkamak mı? Sen ne yapardın? 👁️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-eye-emergency/basics/art-20056647",
+    "https://www.betterhealth.vic.gov.au/health/ConditionsAndTreatments/eye-injuries-chemical-burns"
+  ]
+}

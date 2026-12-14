@@ -1,0 +1,56 @@
+{
+  "id": "2801",
+  "slug": "kaputtan_duman",
+  "title": "Kaputtan Duman",
+  "dizi_adi": "Kaputtan Duman",
+  "gece": 1,
+  "seed": 92801,
+  "sure_sn": 45,
+  "kanca_yazi": "Kırk beş saniyen var.",
+  "scenes": [
+    {
+      "text": "Kaputtan duman çıkıyor. Kırk beş saniyen var.",
+      "prompt": "First-person view from a driver's seat of grey smoke rising from the front of the car hood on a highway, daytime"
+    },
+    {
+      "text": "Otoyolda ailenle giderken burnuna yanık kokusu geldi, göstergede bir ışık yandı.",
+      "prompt": "Close view of hands on a steering wheel, dashboard glowing, faint smoke at the edges of the windshield"
+    },
+    {
+      "text": "Sağa çektin, motoru durdurdun. Duman koyulaşıyor.",
+      "prompt": "A car stopped on a highway shoulder seen from behind, hazard lights blinking, thick smoke from under the hood"
+    },
+    {
+      "text": "Bagajda küçük bir yangın tüpün var. Kaputa uzanmak üç saniye sürer.",
+      "prompt": "Close view of a small red fire extinguisher lying in an open car trunk, no text"
+    },
+    {
+      "text": "Kaputun altından turuncu bir ışık sızıyor. Duman gittikçe kararıyor.",
+      "prompt": "Close view of orange glow and smoke leaking from the gap of a closed car hood, dusk"
+    },
+    {
+      "text": "Arkadaşın bağırıyor: kaputu aç, yangını söndürelim!",
+      "prompt": "Silhouette of a person seen from behind pointing at a smoking car hood on a roadside"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Kaputu açıp tüple söndürür müydün, yoksa kaputa dokunmadan herkesle birlikte uzaklaşır mıydın?",
+      "prompt": "Wide shot of a smoking car on a highway shoulder at dusk, guardrail, no people visible, no signs"
+    }
+  ],
+  "secim": {
+    "A": "Kaputu aç, tüple söndür",
+    "B": "Kaputa dokunma, uzaklaş"
+  },
+  "caption": "Kaputtan duman ve turuncu bir ışık geliyor, elinde yangın tüpü var. Kaputu açar mıydın, yoksa uzaklaşır mıydın? 🔥🚗⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.usfa.fema.gov/prevention/vehicle-fires/",
+    "https://tdi.texas.gov/tips/car-fire-safety.html"
+  ]
+}

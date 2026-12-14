@@ -1,0 +1,64 @@
+{
+  "id": "2902B",
+  "slug": "agaca_tirmandin",
+  "title": "Ağaca Tırmandın",
+  "dizi_adi": "Yaylada Ayı",
+  "gece": 2,
+  "dal": "B",
+  "seed": 92922,
+  "scenes": [
+    {
+      "text": "Hemen ağaca tırmanmayı seçtin.",
+      "prompt": "Hands gripping a rough pine branch, climbing, close view, misty forest"
+    },
+    {
+      "text": "Ayı yavaşça ağacın dibine geldi, gövdeyi kokladı.",
+      "prompt": "A brown bear sniffing the base of a thick pine tree, seen from above through branches"
+    },
+    {
+      "text": "Uzun dakikalar sonra ilgisini kaybedip ormana döndü.",
+      "prompt": "A brown bear walking away from a tree into the misty forest, seen from above"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Ayılar ağaca senden iyi tırmanır.",
+      "prompt": "Looking down from high pine branches at an empty misty forest floor, quiet mood"
+    },
+    {
+      "text": "Amerikan Milli Parklar Servisi ne diyor? Ayıdan kaçma, ağaca da tırmanma.",
+      "prompt": "A misty mountain plateau with pine trees at sunrise, no people, no animals"
+    },
+    {
+      "text": "Koşarsan ayı seni kovalayabilir. Ayılar ağaca da tırmanır.",
+      "prompt": "A pine tree trunk with old claw marks in the bark, soft forest light"
+    },
+    {
+      "text": "Sakin bir sesle konuş ki insan olduğunu anlasın. Yavaşça, yan yan uzaklaş.",
+      "prompt": "Silhouette of a hiker seen from behind walking slowly sideways on a trail, raised hands"
+    },
+    {
+      "text": "Çantanı bırakma, çığlık atma. Ayı takip ederse dur ve yerinde kal.",
+      "prompt": "A hiking backpack on a person's back seen from behind, misty trail, calm light"
+    },
+    {
+      "text": "Bunu yaylaya, kampa giden birine gönder. O otuz saniye bir gün ona lazım olabilir.",
+      "prompt": "Hikers seen from behind walking on a sunny mountain plateau, warm hopeful light"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Koşma, sakin konuşarak yavaşça geri çekil",
+    "kaynak": "ABD Milli Parklar Servisi (NPS)"
+  },
+  "caption": "Çoğunluk ağaca tırmandı. Ama ayı karşısında doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.nps.gov/subjects/bears/safety.htm",
+    "https://www.nps.gov/dena/planyourvisit/bear-safety.htm"
+  ]
+}
