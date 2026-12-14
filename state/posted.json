@@ -441,6 +441,15 @@
       "media_id": "18002791149112933",
       "permalink": "https://www.instagram.com/reel/Dg5gwDBNWiw/",
       "story_id": "18441686206194457"
+    },
+    {
+      "id": "2302A",
+      "title": "Göğsüne Bastın",
+      "date": "2026-12-14",
+      "slot": "11:50",
+      "media_id": "18124618232086101",
+      "permalink": "https://www.instagram.com/reel/Dg7GtM-h93U/",
+      "story_id": "18200543347394739"
     }
   ],
   "atlanan": [
@@ -465,6 +474,7 @@
     "1902B",
     "2002B",
     "2102B",
-    "2202B"
+    "2202B",
+    "2302B"
   ]
 }
