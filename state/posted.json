@@ -459,6 +459,15 @@
       "media_id": "18172615504491028",
       "permalink": "https://www.instagram.com/reel/Dg8FnxnhVCi/",
       "story_id": "17882378964565704"
+    },
+    {
+      "id": "2402A",
+      "title": "Çalıştırmayı Denedin",
+      "date": "2026-12-15",
+      "slot": "11:50",
+      "media_id": "18088227932706981",
+      "permalink": "https://www.instagram.com/reel/Dg9r2XNBYQY/",
+      "story_id": "18124194188068836"
     }
   ],
   "atlanan": [
@@ -484,6 +493,7 @@
     "2002B",
     "2102B",
     "2202B",
-    "2302B"
+    "2302B",
+    "2402B"
   ]
 }
