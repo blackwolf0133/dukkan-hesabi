@@ -477,6 +477,15 @@
       "media_id": "18127582631283665",
       "permalink": "https://www.instagram.com/reel/Dg-qRDYz1mN/",
       "story_id": "18423474259085946"
+    },
+    {
+      "id": "2502A",
+      "title": "Yuvarlandın",
+      "date": "2026-12-16",
+      "slot": "11:50",
+      "media_id": "18133067467872105",
+      "permalink": "https://www.instagram.com/reel/DhAQYh-BG2E/",
+      "story_id": "18440155249151509"
     }
   ],
   "atlanan": [
@@ -503,6 +512,7 @@
     "2102B",
     "2202B",
     "2302B",
-    "2402B"
+    "2402B",
+    "2502B"
   ]
 }
