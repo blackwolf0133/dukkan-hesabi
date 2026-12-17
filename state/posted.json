@@ -495,6 +495,15 @@
       "media_id": "18073957883927496",
       "permalink": "https://www.instagram.com/reel/DhBPP_0hvDt/",
       "story_id": "18126047062941690"
+    },
+    {
+      "id": "2602A",
+      "title": "Hemen Aradın",
+      "date": "2026-12-17",
+      "slot": "11:50",
+      "media_id": "18491266429112665",
+      "permalink": "https://www.instagram.com/reel/DhCypE4soGg/",
+      "story_id": "18095911466290039"
     }
   ],
   "atlanan": [
@@ -522,6 +531,7 @@
     "2202B",
     "2302B",
     "2402B",
-    "2502B"
+    "2502B",
+    "2602B"
   ]
 }
