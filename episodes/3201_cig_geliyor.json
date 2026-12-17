@@ -1,0 +1,58 @@
+{
+  "id": "3201",
+  "slug": "cig_geliyor",
+  "title": "Çığ Geliyor",
+  "dizi_adi": "Çığ Geliyor",
+  "gece": 1,
+  "seed": 93201,
+  "sure_sn": 10,
+  "kanca_yazi": "On saniyen var.",
+  "scenes": [
+    {
+      "text": "Üstüne çığ geliyor. On saniyen var.",
+      "prompt": "First-person view looking up a steep snowy mountain slope, a huge white cloud of snow rushing down toward the camera"
+    },
+    {
+      "text": "Karlı bir yamaçta iki arkadaşınla sessizce yürüyordun.",
+      "prompt": "Three hikers seen from behind crossing a wide snowy slope in single file, bright winter sun"
+    },
+    {
+      "text": "Önce boğuk bir ses duydun. Sonra kar ayağının altında boydan boya çatladı.",
+      "prompt": "Close view of winter boots on snow with a long crack opening across the white surface"
+    },
+    {
+      "text": "Yukarıda dev bir kar bulutu büyüyor, her saniye hızlanıyor.",
+      "prompt": "A massive powder snow cloud growing on a mountain face under a clear blue sky, wide shot"
+    },
+    {
+      "text": "Aşağısı dümdüz açık. Bacakların hemen oraya koşmak istiyor.",
+      "prompt": "First-person view down a steep open snowy slope toward a distant valley, motion feeling"
+    },
+    {
+      "text": "Yan tarafta, biraz ileride akışın kenarı görünüyor.",
+      "prompt": "View sideways across a snowy slope toward a rocky ridge and a few pine trees at the edge"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Dümdüz aşağı mı koşardın, yoksa çaprazdan kenara mı kaçardın?",
+      "prompt": "A lone hiker seen from behind on a snowy slope, open valley below and a rocky ridge to the side, snow cloud above"
+    }
+  ],
+  "secim": {
+    "A": "Dümdüz aşağı koş",
+    "B": "Çaprazdan çığın kenarına kaç"
+  },
+  "caption": "Yamaçtasın, yukarıdan çığ iniyor. Aşağı koşmak mı, kenara kaçmak mı? Sen ne yapardın? 🏔️⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mgm.gov.tr/FILES/genel/brosurler/cig.pdf",
+    "https://avysavvy.avalanche.ca/en-ca/what-to-do-if-you-get-caught",
+    "https://www.fs.usda.gov/about-agency/features/when-snow-becomes-deadly-how-survive-avalanche-forecast-tools-and-training",
+    "https://www.nationalgeographic.com/environment/article/avalanche-safety-tips"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "3202A",
+  "slug": "asagi_kostun",
+  "title": "Aşağı Koştun",
+  "dizi_adi": "Çığ Geliyor",
+  "gece": 2,
+  "dal": "A",
+  "seed": 93221,
+  "scenes": [
+    {
+      "text": "Dümdüz aşağı koşmayı seçtin.",
+      "prompt": "First-person view running down a steep snowy slope, snow spraying from boots"
+    },
+    {
+      "text": "Derin karda her adımda dizine kadar battın. Çığ ise hızlandı.",
+      "prompt": "Close view of legs sinking knee deep in snow, a white cloud approaching far behind"
+    },
+    {
+      "text": "Son anda bir kaya çıkıntısının arkasına sığındın, kar yanından aktı.",
+      "prompt": "A large rock outcrop with powder snow streaming past on one side, a crouching figure seen from behind"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte çığla yarışıp kazanamazsın.",
+      "prompt": "A quiet snowy slope after the snow has settled, lone small silhouette standing by a rock"
+    },
+    {
+      "text": "Meteoroloji ne diyor? Akışın daha yavaş olduğu yan kenarlara ulaşmaya çalış.",
+      "prompt": "Aerial view of a snowy slope where flowing snow is thick in the middle and thin at the rocky edges"
+    },
+    {
+      "text": "Yakalanırsan batonları ve kayakları bırak, yüzer gibi çırpınıp üstte kal.",
+      "prompt": "Ski poles and skis lying abandoned on fresh snow, soft powder drifting in the air"
+    },
+    {
+      "text": "Kar durmadan bir elinle ağzının önünde hava boşluğu aç.",
+      "prompt": "Close view of a gloved hand cupped in front of a scarf, powder snow around, face not visible"
+    },
+    {
+      "text": "Öbür elini yüzeye doğru uzat.",
+      "prompt": "A gloved hand reaching up through light powder snow toward a bright blue sky"
+    },
+    {
+      "text": "Bunu kışın dağa çıkan birine gönder. O on saniye bir gün ona lazım olabilir.",
+      "prompt": "Friends seen from behind looking at calm snowy mountains at golden sunrise, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Çığla yarışma, çaprazdan akışın kenarına kaç",
+    "kaynak": "Meteoroloji Genel Müd., Avalanche Canada"
+  },
+  "caption": "Çoğunluk dümdüz aşağı koştu. Ama çığdan hızlı koşulur mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mgm.gov.tr/FILES/genel/brosurler/cig.pdf",
+    "https://avysavvy.avalanche.ca/en-ca/what-to-do-if-you-get-caught",
+    "https://www.fs.usda.gov/about-agency/features/when-snow-becomes-deadly-how-survive-avalanche-forecast-tools-and-training",
+    "https://www.nationalgeographic.com/environment/article/avalanche-safety-tips"
+  ]
+}

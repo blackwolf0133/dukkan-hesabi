@@ -1,0 +1,58 @@
+{
+  "id": "3401",
+  "slug": "lastik_patladi",
+  "title": "Lastik Patladı",
+  "dizi_adi": "Lastik Patladı",
+  "gece": 1,
+  "seed": 93401,
+  "sure_sn": 10,
+  "kanca_yazi": "On saniyen var.",
+  "scenes": [
+    {
+      "text": "Lastiğin patladı. On saniyen var.",
+      "prompt": "First-person driver view of a highway at dusk, both hands on a steering wheel, the view shaking and tilted"
+    },
+    {
+      "text": "Otoyolda yüz yirmiyle gidiyordun, ailen de arabada.",
+      "prompt": "A family car seen from behind driving on a wide highway at dusk, no logos"
+    },
+    {
+      "text": "Önce büyük bir gürültü koptu. Şimdi direksiyon sertçe sağa çekiyor.",
+      "prompt": "Close view of hands gripping a steering wheel turning to the right, tense light"
+    },
+    {
+      "text": "Araba yalpalıyor, arkadaki kamyon hızla yaklaşıyor.",
+      "prompt": "Rear-view mirror showing the bright headlights of a truck approaching, dusk"
+    },
+    {
+      "text": "Sağ ayağın frenin üstünde. İçindeki ses hemen bas diyor.",
+      "prompt": "Close view of a shoe hovering above the car brake pedal, dark footwell"
+    },
+    {
+      "text": "Babanın sözü aklında: lastik patlarsa frene asılma.",
+      "prompt": "View from the back seat of two silhouettes in the front of a car, highway lights ahead"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Frene sonuna kadar mı basardın, yoksa direksiyonu düz tutup yavaşlamasını mı beklerdin?",
+      "prompt": "Wide shot of a car swaying slightly in its lane on a highway at dusk, small smoke from one tire"
+    }
+  ],
+  "secim": {
+    "A": "Frene sonuna kadar bas",
+    "B": "Direksiyonu tut, yavaşlamasını bekle"
+  },
+  "caption": "Otoyolda yüz yirmiyle giderken lastik patladı. Frene asılmak mı, direksiyonu tutmak mı? 🚗⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.acg.aaa.com/connect/blogs/4c/auto/tire-blowout-tips",
+    "https://cluballiance.aaa.com/the-extra-mile/advice/car/tire-explosion-while-driving",
+    "https://apps.mpi.mb.ca/comms/drivershandbook/blowouts.html",
+    "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+  ]
+}

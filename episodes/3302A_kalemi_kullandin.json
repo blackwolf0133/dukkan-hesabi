@@ -1,0 +1,65 @@
+{
+  "id": "3302A",
+  "slug": "kalemi_kullandin",
+  "title": "Kalemi Kullandın",
+  "dizi_adi": "Arı Soktu",
+  "gece": 2,
+  "dal": "A",
+  "seed": 93321,
+  "scenes": [
+    {
+      "text": "Adrenalin kalemini kullanmayı seçtin. Doğru seçim.",
+      "prompt": "Close view of a hand picking a plain pen-shaped injector out of a backpack"
+    },
+    {
+      "text": "Kalemi uyluğuna bastırdın, bir arkadaşın ambulansı aradı.",
+      "prompt": "A person seen from behind kneeling on grass holding a phone to the ear, meadow"
+    },
+    {
+      "text": "Birkaç dakika sonra nefesi rahatladı, sesi yerine geldi.",
+      "prompt": "Two friends seen from behind on a picnic blanket, one lying calmly, soft light through trees"
+    },
+    {
+      "text": "Ambulans geldi, onu hastaneye götürdü. Şimdi iyi.",
+      "prompt": "An ambulance driving along a country road between green fields, no text"
+    },
+    {
+      "text": "Mayo Kliniği ne diyor? Ağır alerjide hap tek başına yetmez, çok yavaş etki eder.",
+      "prompt": "A small white pill on a wooden picnic table beside a slowly running hourglass, soft light"
+    },
+    {
+      "text": "Hemen yüz on ikiyi ara, adrenalin kalemini uyluğunun dış yanına bastır.",
+      "prompt": "Close view of a hand pressing a plain pen-shaped injector against the outer thigh over trousers"
+    },
+    {
+      "text": "Onu sırtüstü yatır, yiyecek içecek verme.",
+      "prompt": "A person lying on their back on a picnic blanket covered with a light blanket, seen from far, face not visible"
+    },
+    {
+      "text": "Kendini iyi hissetse bile hastaneye gitsin, belirtiler geri dönebilir.",
+      "prompt": "An ambulance parked near a green meadow seen from afar, calm afternoon light, no text"
+    },
+    {
+      "text": "Bunu alerjisi olan bir arkadaşına gönder. O altmış saniye bir gün ona lazım olabilir.",
+      "prompt": "Friends seen from behind walking in a sunny meadow at golden hour, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "A",
+    "metin": "Adrenalin kalemini hemen uygula, yüz on ikiyi ara",
+    "kaynak": "Mayo Kliniği"
+  },
+  "caption": "Çoğunluk adrenalin kalemini kullandı ve haklıydı. Peki alerji hapı neden yetmez? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-anaphylaxis/basics/ART-20056608",
+    "https://www.pollinators.msu.edu/resources/resources/Help%20Ive%20Been%20Stung.pdf",
+    "https://www.aafp.org/pubs/afp/issues/2003/0615/p2541.html"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "3402A",
+  "slug": "frene_bastin",
+  "title": "Frene Bastın",
+  "dizi_adi": "Lastik Patladı",
+  "gece": 2,
+  "dal": "A",
+  "seed": 93421,
+  "scenes": [
+    {
+      "text": "Frene sonuna kadar basmayı seçtin. İlk refleksin buydu.",
+      "prompt": "Close view of a shoe pressing a brake pedal hard, dark footwell"
+    },
+    {
+      "text": "Araba savruldu, şeritler gözünün önünde döndü.",
+      "prompt": "Blurred first-person driver view of highway lanes spinning past, motion blur, dusk"
+    },
+    {
+      "text": "Kamyon son anda yan şeride geçti, emniyet şeridinde durdun.",
+      "prompt": "A truck passing in the next lane while a car stands crooked on the highway shoulder, dusk"
+    },
+    {
+      "text": "Bu sefer şanslıydın. Gerçekte sert fren kontrolü kaybettirir.",
+      "prompt": "A quiet highway shoulder at dusk with curved tire marks on the asphalt, no people"
+    },
+    {
+      "text": "Amerikan Otomobil Birliği ne diyor? Asla frene asılma, direksiyonu ani kırma.",
+      "prompt": "Close view of two steady hands on a steering wheel, calm dusk light"
+    },
+    {
+      "text": "Direksiyonu iki elle sıkı tut, arabayı düz götür.",
+      "prompt": "First-person driver view of a straight highway lane, both hands firmly on the wheel"
+    },
+    {
+      "text": "Ayağını gazdan yavaşça çek, araba kendi kendine yavaşlasın.",
+      "prompt": "Close view of a shoe gently lifting off the accelerator pedal"
+    },
+    {
+      "text": "Kontrol sendeyken dörtlüleri yak, güvenli yerde kenara çek.",
+      "prompt": "A car stopped on a wide highway shoulder with blinking hazard lights at dusk, no people"
+    },
+    {
+      "text": "Bunu uzun yola çıkan birine gönder. O on saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving along an open road toward a golden sunrise, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Frene asılma, direksiyonu sıkı tut, yavaşça yavaşla",
+    "kaynak": "AAA (Amerikan Otomobil Birliği)"
+  },
+  "caption": "Çoğunluk frene sonuna kadar bastı. Ama lastik patlayınca doğrusu bu mu? Cevap videonun sonunda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.acg.aaa.com/connect/blogs/4c/auto/tire-blowout-tips",
+    "https://cluballiance.aaa.com/the-extra-mile/advice/car/tire-explosion-while-driving",
+    "https://apps.mpi.mb.ca/comms/drivershandbook/blowouts.html",
+    "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+  ]
+}

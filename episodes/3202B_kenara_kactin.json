@@ -1,0 +1,66 @@
+{
+  "id": "3202B",
+  "slug": "kenara_kactin",
+  "title": "Kenara Kaçtın",
+  "dizi_adi": "Çığ Geliyor",
+  "gece": 2,
+  "dal": "B",
+  "seed": 93222,
+  "scenes": [
+    {
+      "text": "Çaprazdan çığın kenarına kaçmayı seçtin. Doğru seçim.",
+      "prompt": "First-person view moving diagonally across a snowy slope toward a rocky ridge"
+    },
+    {
+      "text": "Aşağıya değil, hemen yandaki kayalık sırta doğru yöneldin.",
+      "prompt": "A hiker seen from behind hurrying across snow toward a rocky ridge with pine trees"
+    },
+    {
+      "text": "Çığın ortası gürleyerek geçip gitti. Sana sadece biraz kar tozu değdi.",
+      "prompt": "Huge snow cloud rushing past in the middle of the slope, seen from a safe rocky edge"
+    },
+    {
+      "text": "Arkadaşların da seninle sırttaydı. Hepiniz güvendeydiniz.",
+      "prompt": "Three hikers seen from behind standing together on a rocky ridge, settled snow below"
+    },
+    {
+      "text": "Meteoroloji ne diyor? Akışın daha yavaş olduğu yan kenarlara ulaşmaya çalış.",
+      "prompt": "Aerial view of a snowy slope where flowing snow is thick in the middle and thin at the rocky edges"
+    },
+    {
+      "text": "Yakalanırsan batonları ve kayakları bırak, yüzer gibi çırpınıp üstte kal.",
+      "prompt": "Ski poles and skis lying abandoned on fresh snow, soft powder drifting in the air"
+    },
+    {
+      "text": "Kar durmadan bir elinle ağzının önünde hava boşluğu aç.",
+      "prompt": "Close view of a gloved hand cupped in front of a scarf, powder snow around, face not visible"
+    },
+    {
+      "text": "Öbür elini yüzeye doğru uzat.",
+      "prompt": "A gloved hand reaching up through light powder snow toward a bright blue sky"
+    },
+    {
+      "text": "Bunu kışın dağa çıkan birine gönder. O on saniye bir gün ona lazım olabilir.",
+      "prompt": "Friends seen from behind looking at calm snowy mountains at golden sunrise, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Çığla yarışma, çaprazdan akışın kenarına kaç",
+    "kaynak": "Meteoroloji Genel Müd., Avalanche Canada"
+  },
+  "caption": "Çoğunluk çaprazdan kenara kaçtı ve haklıydı. Peki çığa yakalanırsan ne yapmalısın? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mgm.gov.tr/FILES/genel/brosurler/cig.pdf",
+    "https://avysavvy.avalanche.ca/en-ca/what-to-do-if-you-get-caught",
+    "https://www.fs.usda.gov/about-agency/features/when-snow-becomes-deadly-how-survive-avalanche-forecast-tools-and-training",
+    "https://www.nationalgeographic.com/environment/article/avalanche-safety-tips"
+  ]
+}

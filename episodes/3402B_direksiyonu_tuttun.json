@@ -1,0 +1,66 @@
+{
+  "id": "3402B",
+  "slug": "direksiyonu_tuttun",
+  "title": "Direksiyonu Tuttun",
+  "dizi_adi": "Lastik Patladı",
+  "gece": 2,
+  "dal": "B",
+  "seed": 93422,
+  "scenes": [
+    {
+      "text": "Direksiyonu tutup yavaşlamasını beklemeyi seçtin. Doğru seçim.",
+      "prompt": "Close view of two hands firmly gripping a steering wheel, dusk light"
+    },
+    {
+      "text": "Araba sağa çekti ama sen düz tuttun. Frene hiç asılmadın.",
+      "prompt": "First-person driver view staying inside a straight highway lane at dusk"
+    },
+    {
+      "text": "Hızın yavaş yavaş düştü, arkadaki kamyon yanından güvenle geçti.",
+      "prompt": "A truck passing safely in the next lane, seen through the side window"
+    },
+    {
+      "text": "Emniyet şeridinde durdunuz. Herkes iyiydi.",
+      "prompt": "A car stopped on a highway shoulder with blinking hazard lights, family silhouettes behind the guardrail"
+    },
+    {
+      "text": "Amerikan Otomobil Birliği ne diyor? Asla frene asılma, direksiyonu ani kırma.",
+      "prompt": "Close view of two steady hands on a steering wheel, calm dusk light"
+    },
+    {
+      "text": "Direksiyonu iki elle sıkı tut, arabayı düz götür.",
+      "prompt": "First-person driver view of a straight highway lane, both hands firmly on the wheel"
+    },
+    {
+      "text": "Ayağını gazdan yavaşça çek, araba kendi kendine yavaşlasın.",
+      "prompt": "Close view of a shoe gently lifting off the accelerator pedal"
+    },
+    {
+      "text": "Kontrol sendeyken dörtlüleri yak, güvenli yerde kenara çek.",
+      "prompt": "A car stopped on a wide highway shoulder with blinking hazard lights at dusk, no people"
+    },
+    {
+      "text": "Bunu uzun yola çıkan birine gönder. O on saniye bir gün ona lazım olabilir.",
+      "prompt": "A car driving along an open road toward a golden sunrise, warm hopeful mood"
+    }
+  ],
+  "dogru": {
+    "harf": "B",
+    "metin": "Frene asılma, direksiyonu sıkı tut, yavaşça yavaşla",
+    "kaynak": "AAA (Amerikan Otomobil Birliği)"
+  },
+  "caption": "Çoğunluk frene asılmadı, direksiyonu tuttu ve haklıydı. Peki ayağın nerede olmalı? Cevap videoda. ⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.acg.aaa.com/connect/blogs/4c/auto/tire-blowout-tips",
+    "https://cluballiance.aaa.com/the-extra-mile/advice/car/tire-explosion-while-driving",
+    "https://apps.mpi.mb.ca/comms/drivershandbook/blowouts.html",
+    "https://www.michelinman.com/auto/auto-tips-and-advice/car-emergencies/tire-blowout"
+  ]
+}

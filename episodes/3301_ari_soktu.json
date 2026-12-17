@@ -1,0 +1,57 @@
+{
+  "id": "3301",
+  "slug": "ari_soktu",
+  "title": "Arı Soktu",
+  "dizi_adi": "Arı Soktu",
+  "gece": 1,
+  "seed": 93301,
+  "sure_sn": 60,
+  "kanca_yazi": "Altmış saniyen var.",
+  "scenes": [
+    {
+      "text": "Arkadaşını arı soktu. Altmış saniyen var.",
+      "prompt": "Close view of a single bee flying above a picnic blanket in a sunny meadow"
+    },
+    {
+      "text": "Kırda piknikteydiniz. Arıya ağır alerjisi olduğunu biliyordun.",
+      "prompt": "Two friends seen from behind sitting on a picnic blanket in a green meadow, warm light"
+    },
+    {
+      "text": "Boynunda kızarıklık çıktı, sesi kısıldı, nefesi hırıldamaya başladı.",
+      "prompt": "A person seen from behind sitting on grass with one hand on the neck, worried posture"
+    },
+    {
+      "text": "Başı dönüyor, ayakta duramıyor. En yakın hastane yarım saat uzakta.",
+      "prompt": "Blurred tilting first-person view of a sunny meadow and a picnic blanket"
+    },
+    {
+      "text": "Çantasında iki şey var: doktorunun verdiği adrenalin kalemi ve alerji hapı.",
+      "prompt": "Open backpack on grass showing a plain pen-shaped injector and a plain blister pack of pills, no labels"
+    },
+    {
+      "text": "Biri diyor ki: iğne tehlikeli, hap ver, geçer.",
+      "prompt": "A hand holding out a small white pill and a glass of water, meadow background"
+    },
+    {
+      "text": "Sen olsan ne yapardın? Adrenalin kalemini mi kullanırdın, yoksa hap verip bekler miydin?",
+      "prompt": "First-person view of two open hands, one holding a plain pen-shaped injector, the other a small white pill, meadow background"
+    }
+  ],
+  "secim": {
+    "A": "Adrenalin kalemini hemen kullan",
+    "B": "Alerji hapı ver, bekle"
+  },
+  "caption": "Arı soktu, arkadaşının nefesi hırıldıyor. Çantada adrenalin kalemi de var, alerji hapı da. Hangisi? 🐝⏱️",
+  "hashtags": [
+    "#hayattakal",
+    "#acildurum",
+    "#bunubiliyormuydun",
+    "#senolsan",
+    "#kaçsaniyenvar"
+  ],
+  "kaynaklar": [
+    "https://www.mayoclinic.org/first-aid/first-aid-anaphylaxis/basics/ART-20056608",
+    "https://www.pollinators.msu.edu/resources/resources/Help%20Ive%20Been%20Stung.pdf",
+    "https://www.aafp.org/pubs/afp/issues/2003/0615/p2541.html"
+  ]
+}
