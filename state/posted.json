@@ -531,6 +531,15 @@
       "media_id": "18109870400005917",
       "permalink": "https://www.instagram.com/reel/DhGY2ctBfLW/",
       "story_id": "18118227467200424"
+    },
+    {
+      "id": "2802A",
+      "title": "Kaputu Açtın",
+      "date": "2026-12-19",
+      "slot": "11:50",
+      "media_id": "18082369958449511",
+      "permalink": "https://www.instagram.com/reel/DhH8QQKBkJc/",
+      "story_id": "18073535861787026"
     }
   ],
   "atlanan": [
@@ -560,6 +569,7 @@
     "2402B",
     "2502B",
     "2602B",
-    "2702B"
+    "2702B",
+    "2802B"
   ]
 }
