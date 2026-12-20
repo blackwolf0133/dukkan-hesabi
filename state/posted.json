@@ -549,6 +549,15 @@
       "media_id": "18149995738610475",
       "permalink": "https://www.instagram.com/reel/DhI9ov-hHzj/",
       "story_id": "18665382328017724"
+    },
+    {
+      "id": "2902A",
+      "title": "Geri Çekildin",
+      "date": "2026-12-20",
+      "slot": "11:50",
+      "media_id": "17919517218490938",
+      "permalink": "https://www.instagram.com/reel/DhKhWS7hHO5/",
+      "story_id": "18004080189109195"
     }
   ],
   "atlanan": [
@@ -579,6 +588,7 @@
     "2502B",
     "2602B",
     "2702B",
-    "2802B"
+    "2802B",
+    "2902B"
   ]
 }
