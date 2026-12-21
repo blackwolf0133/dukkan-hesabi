@@ -567,6 +567,15 @@
       "media_id": "18046977518851847",
       "permalink": "https://www.instagram.com/reel/DhLiZZAhAS5/",
       "story_id": "18140956618658576"
+    },
+    {
+      "id": "3002A",
+      "title": "Bezle Sildin",
+      "date": "2026-12-21",
+      "slot": "11:50",
+      "media_id": "17996791518077556",
+      "permalink": "https://www.instagram.com/reel/DhNF3YVhSLf/",
+      "story_id": "17963794497261183"
     }
   ],
   "atlanan": [
@@ -598,6 +607,7 @@
     "2602B",
     "2702B",
     "2802B",
-    "2902B"
+    "2902B",
+    "3002B"
   ]
 }
