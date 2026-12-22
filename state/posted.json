@@ -585,6 +585,15 @@
       "media_id": "18105808067409135",
       "permalink": "https://www.instagram.com/reel/DhOHOnjRlQh/",
       "story_id": "18105000878554042"
+    },
+    {
+      "id": "3102A",
+      "title": "Arabada Kaldın",
+      "date": "2026-12-22",
+      "slot": "11:50",
+      "media_id": "18441607774178059",
+      "permalink": "https://www.instagram.com/reel/DhPqxymMBIp/",
+      "story_id": "18121814285115700"
     }
   ],
   "atlanan": [
@@ -617,6 +626,7 @@
     "2702B",
     "2802B",
     "2902B",
-    "3002B"
+    "3002B",
+    "3102B"
   ]
 }
