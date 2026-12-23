@@ -603,6 +603,15 @@
       "media_id": "18114235139263316",
       "permalink": "https://www.instagram.com/reel/DhQsEoizi_t/",
       "story_id": "18196356508414016"
+    },
+    {
+      "id": "3202A",
+      "title": "Aşağı Koştun",
+      "date": "2026-12-23",
+      "slot": "11:50",
+      "media_id": "18002243439051401",
+      "permalink": "https://www.instagram.com/reel/DhSPmMrs9R_/",
+      "story_id": "18132269893854135"
     }
   ],
   "atlanan": [
@@ -636,6 +645,7 @@
     "2802B",
     "2902B",
     "3002B",
-    "3102B"
+    "3102B",
+    "3202B"
   ]
 }
