@@ -639,6 +639,15 @@
       "media_id": "17930682426448038",
       "permalink": "https://www.instagram.com/reel/DhV1Yt6BQ6G/",
       "story_id": "17920448886567666"
+    },
+    {
+      "id": "3402A",
+      "title": "Frene Bastın",
+      "date": "2026-12-25",
+      "slot": "11:50",
+      "media_id": "17913179052329706",
+      "permalink": "https://www.instagram.com/reel/DhXZQVhhT4Z/",
+      "story_id": "18135864793915177"
     }
   ],
   "atlanan": [
@@ -674,6 +683,7 @@
     "3002B",
     "3102B",
     "3202B",
-    "3302B"
+    "3302B",
+    "3402B"
   ]
 }
